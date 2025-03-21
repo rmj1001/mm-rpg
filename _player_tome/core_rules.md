@@ -3,7 +3,7 @@
 title: Core Rules  
 layout: default  
 permalink: /core-rules  
-nav_order: 1
+nav\_order: 1
 
 ---
 
@@ -35,8 +35,7 @@ nav_order: 1
 *   Skill points may be saved to train more expensive skills.
 *   Note: Unless otherwise indicated:
     *   The skill action always succeeds as long as the character is trained.
-    *   Skills actions may be used an unlimited number of times per day.  
-         
+    *   Skills actions may be used an unlimited number of times per day.
 
 ## Character Needs
 
@@ -61,13 +60,11 @@ Characters can gain back lost power points, up to their normal power score, if t
 
 If an unconscious character is not aided by another or healed within an hour, that character dies.
 
-##   
 Combat
 
 *   Your character can lose POW points from combat. Each point of damage deals a -1 penalty to Power.
 *   If your character loses POW points, they must roll a save against their score. If they fail, they drop unconscious. They also take the **Deprived** condition.
 
-###   
 Initiative
 
 *   Group initiative: 1d6 (players vs enemies)
@@ -78,8 +75,7 @@ Initiative
 
 ### Combat Actions
 
-Choose one of the following actions on your turn in a round of combat.  
- 
+Choose one of the following actions on your turn in a round of combat.  
 
 *   Melee Attack (POW check): Apply target's armor points as a penalty to the roll.
 *   Ranged Attack (AGI check, consume 1 arrow): Apply target's armor points as a penalty to the roll.
@@ -95,7 +91,9 @@ Choose one of the following actions on your turn in a round of combat.
 *   Roll weapon hit dice.
 *   Reduce target’s POW by damage.
 
-## Advancement
+# Advancement
+
+## Early Play (Level 0-19)
 
 *   Levels
     *   Characters start at level 0, and they gain 1 level for every game session they survive.
@@ -105,13 +103,10 @@ Choose one of the following actions on your turn in a round of combat.
     *   Spellbook: One new spell may be added to your character's spellbook, if your character is trained in spell casting.
     *   Elixir: One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
 
-## Realms
+## Realms (Level 20+)
 
-  
-Starting at 20th level, characters may establish their own sovereign realms, either as a group or individually. See the Realms page for more details.  
- 
+Starting at 20th level, characters may establish their own sovereign realms, either as a group or individually. See the Realms page for more details.  
 
-## Deification  
- 
+## Deification (Level 40+)
 
 At 40th level, surviving characters become so powerful that they achieve godhood. See the Divinity page for more details.

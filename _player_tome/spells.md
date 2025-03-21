@@ -1,6 +1,6 @@
 ---
 title: Spells
-layout: page
+layout: default
 permalink: /spells
 ---
 

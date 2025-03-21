@@ -1,6 +1,6 @@
 ---
 title: Elixirs
-layout: page
+layout: default
 permalink: /elixirs
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Character Creation
-layout: page
+layout: default
 permalink: /character-creation
 ---
 

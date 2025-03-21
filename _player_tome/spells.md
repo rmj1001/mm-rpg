@@ -7,4 +7,6 @@ nav_order: 4
 
 # Spells
 
+* * *
+
 _**Spells coming soon!**_

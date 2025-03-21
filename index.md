@@ -6,7 +6,7 @@ permalink: /home
 
 # Magick & Mazes
 
-Magick & Mazes is a lightweight tabletop RPG inspired by a few games, including Knave 2e, Cairn, Old School Essentials, and the Rules Cyclopedia. This game is meant to played in the "theatre of the mind", with at least one player and one referee. The referee will create the world, adventures, and some entities living in that world. The player will explore the world, fight, find treasure, and attempt to make their mark.
+Magick & Mazes is a lightweight tabletop RPG inspired by a few OSR/NSR games, including Knave 2e and Cairn. This game is meant to played in the "theatre of the mind", with at least one player and one referee. The referee will create the world, adventures, and some entities living in that world. The player will explore the world, fight, find treasure, and attempt to make their mark.
 
 ## Licenses and Attribution
 

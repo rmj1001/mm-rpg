@@ -3,7 +3,7 @@
 title: Divinity  
 layout: default  
 permalink: /divinity  
-nav\_order: 7
+nav_order: 7
 
 ---
 

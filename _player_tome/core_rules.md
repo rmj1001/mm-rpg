@@ -3,7 +3,7 @@
 title: Core Rules  
 layout: default  
 permalink: /core-rules  
-nav\_order: 1
+nav_order: 1
 
 ---
 

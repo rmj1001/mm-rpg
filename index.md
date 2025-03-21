@@ -19,3 +19,5 @@ Header image created using DreamUp on DeviantArt. Click [here](https://www.devia
 **Version:** Magick & Mazes 1.0 alpha.
 
 **Disclaimer:** _Some parts of this game have not yet been created, notably Mage spells, Alchemist mixtures, and guidelines for adventure design. The Bestiary is also a work in progress._
+
+**Fork me!** This game is made to be hacked, just like its predecessors. Go to [this repository](https://github.com/rmj1001/mm-rpg) if you'd like to use the code!

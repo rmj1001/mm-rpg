@@ -9,6 +9,8 @@ nav_order: 1
 
 # Core Rules
 
+* * *
+
 ## Ability Checks
 
 * * *

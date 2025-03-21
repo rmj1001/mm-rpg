@@ -9,6 +9,8 @@ nav_order: 7
 
 # Divinity
 
+* * *
+
 At 40th level, surviving characters become so powerful that they achieve godhood.
 
 *   All abilities are increased to 19.

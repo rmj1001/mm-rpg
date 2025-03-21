@@ -10,7 +10,6 @@ nav_order: 4
 ## Stat Block Template
 
 ```markdown
-
 - Name: 
 - Abilities:
     - POW: #
@@ -21,7 +20,6 @@ nav_order: 4
 - Description: 
 - Quirk/Tactic/Unique Trait: 
 - [OPTIONAL] Special Ability:
-
 ```
 
 ## General Guidelines

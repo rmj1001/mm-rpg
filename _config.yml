@@ -2,7 +2,24 @@ title: Just the Docs Template
 description: A starter template for a Jeykll site using the Just the Docs theme!
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
+url: https://rmj1001.github.io/mm-rpg/
 
-aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+footer_content: "Magick & Mazes © 2025 by Roy Conn is licensed under Creative Commons Attribution 4.0 International."
+nav_enabled: true
+heading_anchors: true
+color_scheme: dark
+
+collections:
+  player_tome:
+    permalink: "/:collection/:path/"
+    output: true
+  warden_tome:
+    permalink: "/:collection/:path/"
+    output: true
+
+just_the_docs:
+  collections:
+    player_tome:
+      name: Player Tome
+    warden_tome:
+      name: Warden Tome

@@ -2,6 +2,7 @@
 title: Character Creation
 layout: default
 permalink: /character-creation
+nav_order: 2
 ---
 
 # Character Creation

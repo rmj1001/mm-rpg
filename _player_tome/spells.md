@@ -2,6 +2,7 @@
 title: Spells
 layout: default
 permalink: /spells
+nav_order: 4
 ---
 
 # Spells

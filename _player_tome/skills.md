@@ -2,6 +2,7 @@
 title: Skills
 layout: default
 permalink: /skills
+nav_order: 3
 ---
 
 # Character Skills

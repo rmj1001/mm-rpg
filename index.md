@@ -10,7 +10,7 @@ Magick & Mazes is a lightweight tabletop RPG inspired by a few games, including 
 
 ## Licenses and Attribution
 
-Magick & Mazes © 2024 by Roy Conn is licensed under CC BY-SA 4.0. To view a copy of this license, visit [https://creativecommons.org/licenses/by-sa/4.0/.](https://creativecommons.org/licenses/by-sa/4.0/.) 
+Magick & Mazes © 2024 by Roy Conn is licensed under CC BY-SA 4.0. To view a copy of this license, visit [https://creativecommons.org/licenses/by-sa/4.0/.](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Header image created using DreamUp on DeviantArt. Click [here](https://www.deviantart.com/magicknmazes/art/Cozy-medieval-tavern-with-fireplace-1107556744) to see the original post.
 

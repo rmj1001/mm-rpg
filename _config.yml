@@ -1,9 +1,8 @@
 title: Magick & Mazes
 description: Magick & Mazes is a lightweight tabletop RPG inspired by a few OSR/NSR games, including Knave 2e and Cairn
 theme: just-the-docs
-
-url: https://rmj1001.github.io/mm-rpg/home
-
+url: https://rmj1001.github.io/mm-rpg
+baseurl: "/home"
 footer_content: "Magick & Mazes © 2025 by Roy Conn is licensed under Creative Commons Attribution 4.0 International."
 nav_enabled: true
 heading_anchors: true

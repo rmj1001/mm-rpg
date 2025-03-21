@@ -11,6 +11,8 @@ nav_order: 6
 
 ### Building a Realm
 
+* * *
+
 *   Clear out a region of the world from major threats
 *   Build and customize a fortification
 *   Establish at least one settlement with settlers
@@ -18,6 +20,8 @@ nav_order: 6
 *   Train some settlers for defense and warfare
 
 ### Maintaining a Realm
+
+* * *
 
 Realm Administration
 
@@ -34,6 +38,8 @@ War & Realm Defense
 Note: All prices listed on this page are written in denominations of 1,000 GP. 50k is equivalent to 50,000 GP.
 
 ## Building a Castle
+
+* * *
 
 ### Fortifications
 
@@ -66,20 +72,30 @@ Each of these may be purchased once for a given fortification. Unless otherwise 
 
 ## Establishing Settlements
 
+* * *
+
 Coming soon!
 
 ## Retainers
+
+* * *
 
 Coming soon!
 
 ## Realm Administration
 
+* * *
+
 Coming soon!
 
 ## War & Realm Defense
 
+* * *
+
 Coming soon!
 
 ## Diplomacy
+
+* * *
 
 Coming soon!

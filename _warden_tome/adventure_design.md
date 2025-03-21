@@ -7,4 +7,6 @@ nav_order: 2
 
 # Adventure Design
 
+* * *
+
 *Coming soon!*

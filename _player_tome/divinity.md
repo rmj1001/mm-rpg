@@ -19,9 +19,13 @@ At 40th level, surviving characters become so powerful that they achieve godhood
 
 ## Divinity Ability
 
+* * *
+
 Deified characters gain a new ability, "Divinity", or DIV for short. At 40th level, the character rolls 3d6 to determine their initial DIV score.  
 
 ## Leveling Up
+
+* * *
 
 Deities may choose ONE of the following options every 4 levels instead of a mortal level up option:
 
@@ -31,6 +35,8 @@ Deities may choose ONE of the following options every 4 levels instead of a mort
 **Note:** A character may only attain ONE perfected divine power, unless the referee rules otherwise.  
 
 ## Divine Powers
+
+* * *
 
 The following powers may be gained by Deities by spending the noted number of Divine Power Points (DPP):
 

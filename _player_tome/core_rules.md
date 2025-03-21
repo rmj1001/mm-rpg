@@ -11,6 +11,8 @@ nav_order: 1
 
 ## Ability Checks
 
+* * *
+
 *   Roll under: Roll at or under the ability or die roll range to succeed the check.
 *   Critical Rolls: Automatic success/failure for ability checks when the number is rolled.
     *   Success: 1
@@ -29,6 +31,8 @@ nav_order: 1
 
 ## Skills
 
+* * *
+
 *   Each character starts with a number of skill points to invest with. See Character Creation.
 *   Characters may also gain skill points at certain level intervals.
 *   These points may be used to train different skills, or to improve some skills.
@@ -39,12 +43,16 @@ nav_order: 1
 
 ## Character Needs
 
+* * *
+
 Your character has certain needs that need to be met. Failing to meet any of these needs daily results in taking the "Deprived" condition.
 
 *   Daily Rations
 *   Water or liquids
 
 ## Healing
+
+* * *
 
 Characters can gain back lost power points, up to their normal power score, if they receive healing services or take time to intentionally rest.
 
@@ -58,14 +66,18 @@ Characters can gain back lost power points, up to their normal power score, if t
 
 ## Death
 
+* * *
+
 If an unconscious character is not aided by another or healed within an hour, that character dies.
 
-Combat
+## Combat
+
+* * *
 
 *   Your character can lose POW points from combat. Each point of damage deals a -1 penalty to Power.
 *   If your character loses POW points, they must roll a save against their score. If they fail, they drop unconscious. They also take the **Deprived** condition.
 
-Initiative
+### Initiative
 
 *   Group initiative: 1d6 (players vs enemies)
 *   Group with higher role attacks first
@@ -92,6 +104,8 @@ Choose one of the following actions on your turn in a round of combat.  
 *   Reduce target’s POW by damage.
 
 # Advancement
+
+* * *
 
 ## Early Play (Level 0-19)
 

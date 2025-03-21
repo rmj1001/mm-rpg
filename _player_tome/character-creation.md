@@ -7,6 +7,8 @@ nav_order: 2
 
 # Character Creation
 
+* * *
+
 ## Character Sheet
 
 You can use a sheet of notebook paper for your character sheet, our Google Sheet, or the PDF!
@@ -25,6 +27,8 @@ You can use a sheet of notebook paper for your character sheet, our Google Sheet
 
 ## Creating a Character
 
+* * *
+
 Grab a piece of paper and start generating your character!
 
 1.  Choose a character name. [Fantasy Name Generators](https://www.fantasynamegenerators.com/) is a good place to find inspiration.
@@ -40,6 +44,8 @@ _**PRO TIP:**_ If you are using the digital character sheet (see above), at the 
 
 ## Abilities
 
+* * *
+
 Roll 3d6 each. At the end, you may optionally swap two abilities.
 
 *   **POW** - Power
@@ -48,13 +54,19 @@ Roll 3d6 each. At the end, you may optionally swap two abilities.
 
 ## Guard
 
+* * *
+
 Roll 1d6. This is your Guard score.
 
 ## Armor
 
+* * *
+
 Equipped armor grants the user armor points, which provide protection against some damage during combat.
 
 ## Inventory
+
+* * *
 
 All items take up an inventory slot but the quantity of the item may vary inside the slot.
 
@@ -66,9 +78,13 @@ _**PRO TIP:**_ Collaborate with the party to pick out equipment for the adventur
 
 ## Age
 
+* * *
+
 Roll 1d20 and add 20. (`1d20+20`)
 
 ## Character Traits
+
+* * *
 
 Roll 1d10 for each of these tables to flesh out your character.
 

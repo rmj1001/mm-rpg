@@ -7,9 +7,13 @@ nav_order: 3
 
 # Character Skills
 
+* * *
+
 Each character starts with a number of skill points to invest with. These points may be used to purchase different skills, or even to increase the level of some skills.
 
 ## **Combat**
+
+* * *
 
 *   **Double Attack (1 SP):** The character may attempt two melee or ranged attacks instead of one for their combat turn.
 *   **Morale Boost (1 SP):** The character encourages his allies, giving them a +1 bonus to their attacks for one turn.
@@ -18,6 +22,8 @@ Each character starts with a number of skill points to invest with. These points
 *   **Precise Aim (# SP):** The character fires a ranged weapon with a bonus of # for their AGI roll, up to 19 total AGI.
 
 ## **Magick**
+
+* * *
 
 *   **Arcane Spellcasting (# SP):** The character consults a spellbook, and speaks an incantation.
     *   Requires: Spellbook.
@@ -42,6 +48,8 @@ Each character starts with a number of skill points to invest with. These points
     *   The character begins with # elixirs in their book of alchemy.
 
 ## **Utilities**
+
+* * *
 
 *   **Detect Trap (1 SP):** The character searches and listens for evidence of a hidden trap in the immediate area. If a trap is present, the characters finds it successfully.
 *   **Disable Trap (2 SP):** If the character has found a hidden or obvious trap, the character fully disables the trap. 

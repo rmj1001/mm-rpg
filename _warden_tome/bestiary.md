@@ -7,4 +7,6 @@ nav_order: 3
 
 # Bestiary
 
+* * *
+
 *Coming soon!*

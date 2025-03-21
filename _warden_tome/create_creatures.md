@@ -7,6 +7,8 @@ nav_order: 4
 
 # How to Create Custom Creatures
 
+* * *
+
 ## Stat Block Template
 
 ```markdown
@@ -23,6 +25,8 @@ nav_order: 4
 ```
 
 ## General Guidelines
+
+* * *
 
 Abilities:
 
@@ -42,6 +46,8 @@ Armor:
 
 ## NPCs
 
+* * *
+
 - Abilities: Keep most average.
 - One ability may be higher tiered, up to rare, if the NPC is exceptionally skilled in that ability.
 - Armor: Intelligent but Weak.
@@ -49,6 +55,8 @@ Armor:
 - Special Ability: Don’t give the NPC a special ability unless they’re a friendly intelligent non-playable creature.
 
 ## Conversion from OSR
+
+* * *
 
 Abilities:
 

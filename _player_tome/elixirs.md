@@ -9,6 +9,8 @@ nav_order: 5
 
 ## **Ingredients**
 
+* * *
+
 All elixirs on this page require the following ingredients, in addition to the specific ingredients listed:
 
 *   3 Glass Bottles
@@ -16,9 +18,13 @@ All elixirs on this page require the following ingredients, in addition to the s
 
 ## **Dosing**
 
+* * *
+
 Potions take effect when they are drunk or touch a target by some means (splashing, dipped arrows/weapons, etc). If the potion takes effect for a target, assume the full potion has been consumed by the effort.
 
 ## **Potions**
+
+* * *
 
 *   Potion of Healing
     *   Restore 1d6 VIT when drunk, up to the character's full VIT.

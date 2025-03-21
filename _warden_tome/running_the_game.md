@@ -7,4 +7,6 @@ nav_order: 1
 
 # How to Run Magick & Mazes
 
+* * *
+
 *Coming soon!*

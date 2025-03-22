@@ -34,7 +34,7 @@ Deities may choose ONE of the following options every 4 levels instead of a mort
 * Increase DIV one point, up to a maximum of 19 total DIV.
 * Gain 1 divine power.
 
-**Note:** A character may only attain ONE perfected divine power, unless the referee rules otherwise.  
+**Note:** A character may only attain ONE perfected divine power, unless the Warden rules otherwise.  
 
 ## Divine Powers
 

@@ -83,7 +83,7 @@ If an unconscious character is not aided by another or healed within an hour, th
 
 * Group initiative: 1d6 (players vs enemies)
 * Group with higher role attacks first
-* Initiative tie means referee re-rolls.
+* Initiative tie means Warden re-rolls.
 * Re-roll initiative after each round of combat.
 * Large Parties: Recommended to take turns going clockwise resolving combat during Party’s turn in combat.
 

@@ -19,9 +19,6 @@ nav_order: 1
 * Critical Rolls: Automatic success/failure for ability checks when the number is rolled.
   * Success: 1
   * Failure: 20
-* Bonuses/Penalties:
-  * Apply to score, not the rolls (maximum 19 score)
-  * Ex: Pow 17 w/ bonus of +1 means roll a check for POW 18. Roll at or under 18 to succeed the check
 * Equivalents:
   * Power (POW): Strength/Constitution
   * Agility (AGI): Dexterity
@@ -35,13 +32,10 @@ nav_order: 1
 
 * * *
 
-* Each character starts with a number of skill points to invest with. See Character Creation.
-* Characters may also gain skill points at certain level intervals.
-* These points may be used to train different skills, or to improve some skills.
-* Skill points may be saved to train more expensive skills.
-* Note: Unless otherwise indicated:
-  * The skill action always succeeds as long as the character is trained.
-  * Skills actions may be used an unlimited number of times per day.
+Skills are special abilities that can be gained with character advancement. Unless otherwise noted:
+
+* The skill action always succeeds as long as the character is trained.
+* Skills actions may be used an unlimited number of times per day.
 
 ## Character Needs
 

@@ -47,30 +47,36 @@ Note: All prices listed on this page are written in denominations of 1,000 GP. 5
 
 The following are varieties of available fortifications. They may be extended with special features which enhance some character's abilities over time, or provide resources.
 
-* Wooden Fort (5k, 2 FP): Forts are simple strongholds where characters can rest, heal, train, and work.
-* Fortified Settlement (25k, 5 FP): Build stone walls and a gate around an existing settlement
-* Citadel and Castle Keep (50k, 10 FP): Citadels provide a safer haven for characters, their servants, and the people they rule. They typically consist of several layers of walls and gates.
-
-### Skill Plots
-
-The following features may be added to a fortification for training and work. Unless otherwise noted, each feature costs 20k gold. All features may only be added once to a fortification.  
-
-* Martial Field: Best for martial characters. One combat skill may gain an extra point every 4 levels in addition to the character's boost.
-* Arcane Library: Best for arcane characters. One extra spell may be gained every 4 levels in addition to the character's boost.
-* Chapel & Infirmary: Best for healers and fighters against the undead. Characters gain an extra point, not exceeding 6 points, for the Heal Party Member skill. The character may also obtain 3 free bottles of holy water when they visit.
-* Alchemy Lab: Best for alchemist characters. Characters may add one additional elixir to their Book of Alchemy every 4 levels in addition to their character's boost.
-* Secret Passages & Lair: Best for spies and dungeoneers. One utility skill may gain an extra point every 4 levels in addition to the character's boost.
+| Fortification        | Cost      | Description                                                                                                                                           |
+| -------------------- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Wooden Fort          | 5,000 gp  | Forts are simple strongholds where characters can rest, heal, train, and work.                                                                        |
+| Fortified Settlement | 10,000 gp | Build stone walls and a gate around an existing settlement.                                                                                           |
+| Citadel & Castle     | 50,000 gp | Citadels provide a safer haven for characters, their servants, and the people they rule. They typically consist of several layers of walls and gates. |
 
 ### Defenses
 
-Each of these may be purchased once for a given fortification. Unless otherwise noted, each defense may be purchased for 1k gold and are worth 1 FP.
+Each of these may be purchased once for a given Citadel & Castle.
 
-* Moats
-* Tunnels
-* Archer Towers
-* Pillboxes in fort walls
-* Field Spikes
-* Anti-magic fields (5k): Disables magic outside the fortification for a 1 mile radius.
+| Defense           | Cost | Description                                                 |
+| ----------------- | ---- | ----------------------------------------------------------- |
+| Moats             | 1k   | Attackers take 1d4 damage when entering the City.           |
+| Tunnels           | 1k   | City defenders go first in initiative.                      |
+| Archer Towers     | 5k   | City Archers in the fort may re-roll attacks once per turn. |
+| Pillboxes         | 3k   | City Archers promote their bows' damage dice.               |
+| Field Spikes      | 3k   | Attackers take 1d6 damage when entering the City.           |
+| Anti-magic fields | 20k  | Attackers cannot use spells within 1 mile of the City.      |
+
+### Skill Plots
+
+The following features may be added to a fortification for training and work. Unless otherwise noted, each feature costs 20k gold. All features may only be added once to a fortification.
+
+| Skill Plot       | Description                                                                       |
+| ---------------- | --------------------------------------------------------------------------------- |
+| Martial Field    | Gain one extra combat skill every 4 levels.                                       |
+| Arcane Library   | Gain one extra arcane skill or spell every 4 levels.                              |
+| Chapel/Infirmary | Character may heal 1 more target per day.                                         |
+| Alchemy Lab      | Characters may add one additional elixir to their Book of Alchemy every 4 levels. |
+| Secret Passages  | Gain one extra utility skill every 4 levels.                                      |
 
 ## Establishing Settlements
 

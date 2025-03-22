@@ -31,7 +31,7 @@ Each character starts with one skill. Additional skills may be added later.
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Arcane Spellcasting | The character speaks an incantation from their spellbook and incurs one point of fatigue.                                                         |
 | Divine Favor        | The character uses any spell on the spell list, takes two points of fatigue. Must have a patron deity.                                            |
-| Healing Hands       | Once per turn, target party member may be healed 1d4 POW.                                                                                         |
+| Healing Hands       | Once per day, target may be healed 1d6 POW.                                                                                                       |
 | Turn Undead         | Make a MEN check. If successful, the undead foe takes 1d6 damage. **(REQUIRES: HOLY SYMBOL)**                                                     |
 | Create Holy Water   | 3 bottles of holy water are created. **(REQUIRES: 3 BOTTLES OF WATER)**                                                                           |
 | Brew Elixir         | Produces 3 bottles of an elixir found in the character's Book of Alchemy. **(REQUIRES: BOOK OF ALCHEMY,3 CLASS BOTTLES, INGREDIENTS FOR ELIXIR)** |

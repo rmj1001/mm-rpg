@@ -36,8 +36,8 @@ Grab a piece of paper and start generating your character!
 1. Choose a character name. [Fantasy Name Generators](https://www.fantasynamegenerators.com/) is a good place to find inspiration.
 2. Roll abilities.
 3. Add 4d20 gold pieces to your coin purse.
-4. Purchase Armor. Allotment: 1 armor and/or 1 shield.
-5. Write down your Armor Points (**AP**).
+4. Purchase Armor.
+5. Write down your Armor Points (**AP**). You get one AP per piece of armor.
 6. Buy Weapons and Adventuring Gear.
 7. Generate character details (see below).
 

@@ -53,12 +53,6 @@ Roll 3d6 each. At the end, you may optionally swap two abilities.
 * **AGI** - Agility
 * **MEN** - Mentality
 
-## Guard
-
-* * *
-
-Roll 1d6. This is your Guard score.
-
 ## Armor
 
 * * *

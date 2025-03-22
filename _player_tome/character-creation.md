@@ -13,20 +13,13 @@ nav_order: 2
 
 * * *
 
-You can use a sheet of notebook paper for your character sheet, our Google Sheet, or the PDF!
+In the true spirit of old-school play, we recommend making your own character sheet. This can be done on notebook paper, letter-sized printer paper, even an index card! Here's a few guidelines that will help you design your sheet:
 
-### Digital Character Sheet
-
-1. Click [here.](https://docs.google.com/spreadsheets/d/1i4LTlRfly1X3Pa5Ml-z7lHIF1aL2T4iDBmat26nnXmg/edit?usp=sharing)
-2. Click File > Make a Copy.
-3. Give the character sheet your character's name.
-4. Save the sheet to your Google Drive.
-5. Start filling it out using the steps below.
-
-### Printed Character Sheet
-
-* Download [this PDF](https://drive.google.com/file/d/1DVxLziF32d-qI-7Vh8Xw3y29Uy8Yx-Vr/view?usp=sharing) and print it out!
-
+- The first page can contain your character's name, traits, age, and ability scores.
+- The second page can be your character's equipment and skills.
+  - *Pro Tip:* Number down the lines for the number of equipment slots your character has.
+- If your character eventually takes on a spellbook and casts spells, use a third page to note down his trained spells.
+  
 ## Creating a Character
 
 * * *
@@ -41,7 +34,7 @@ Grab a piece of paper and start generating your character!
 6. Buy Weapons and Adventuring Gear.
 7. Generate character details (see below).
 
-_**PRO TIP:**_ If you are using the digital character sheet (see above), at the bottom of the character sheet, there are 3 buttons you can click. These will roll your abilities, gold, and age for you.
+***PRO TIP:*** If you are using the digital character sheet (see above), at the bottom of the character sheet, there are 3 buttons you can click. These will roll your abilities, gold, and age for you.
 
 ## Abilities
 
@@ -49,9 +42,9 @@ _**PRO TIP:**_ If you are using the digital character sheet (see above), at the 
 
 Roll 3d6 each. At the end, you may optionally swap two abilities.
 
-* **POW** - Power
-* **AGI** - Agility
-* **MEN** - Mentality
+- **POW** - Power
+- **AGI** - Agility
+- **MEN** - Mentality
 
 ## Armor
 
@@ -65,11 +58,11 @@ Equipped armor grants the user armor points, which provide protection against so
 
 All items take up an inventory slot but the quantity of the item may vary inside the slot.
 
-* **Coin purse:** 0-100gp.
-* **Backpack:** 9 slots +1 for each point above 13 POW (max 15 slots).
-* **Recommended adventuring gear:** rations, waterskin, torches.
+- **Coin purse:** 0-100gp.
+- **Backpack:** 9 slots +1 for each point above 13 POW (max 15 slots).
+- **Recommended adventuring gear:** rations, waterskin, torches.
 
-_**PRO TIP:**_ Collaborate with the party to pick out equipment for the adventure so unnecessary duplicates aren’t an issue.
+***PRO TIP:*** Collaborate with the party to pick out equipment for the adventure so unnecessary duplicates aren’t an issue.
 
 ## Age
 

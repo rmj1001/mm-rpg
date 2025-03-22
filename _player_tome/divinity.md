@@ -14,7 +14,7 @@ nav_order: 7
 At 40th level, surviving characters become so powerful that they achieve godhood.
 
 * All abilities are increased to 19.
-* The character gains 6 mortal skill points.
+* The character gains 2 additional mortal skills.
 * The character no longer needs food and water to maintain or heal POW.
 * You do not need to roll a POW save when you take damage. Rather, once you drop to 0 POW, your avatar is destroyed. You must wait 1 week to form a new one.
 * The character gains a new ability called "Divinity", or DIV.

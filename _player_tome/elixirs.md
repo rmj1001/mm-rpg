@@ -29,7 +29,7 @@ Potions take effect when they are drunk or touch a target by some means (splashi
 * * *
 
 * Potion of Healing
-  * Restore 1d6 VIT when drunk, up to the character's full VIT.
+  * Restore 1d6 POW when drunk, up to the character's full POW.
   * Ingredients: 1 Poppy Flower
 * Potion of Harm
   * Deals 1d8 damage to target.

@@ -2,7 +2,7 @@
 title: The Market
 layout: default
 permalink: /market
-nav_order: 8
+nav_order: 3
 ---
 
 # The Market

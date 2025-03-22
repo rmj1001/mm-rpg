@@ -2,7 +2,7 @@
 title: Elixirs
 layout: default
 permalink: /elixirs
-nav_order: 5
+nav_order: 6
 ---
 
 # Elixirs

@@ -115,7 +115,7 @@ Choose one of the following actions on your turn in a round of combat.  
   * Characters start at level 0, and they gain 1 level for every game session they survive.
 * Power-ups: Every 4th level (level 4, 8, 12, etc), characters may choose one of the following boosts:
   * Abilities: One ability may be increased by one point, not exceeding 19 points for that ability.
-  * Skill Training: The character gains 1 skill point to spend, or save for a higher-tier skill.
+  * Skill Training: The character may acquire 1 new skill.
   * Spellbook: One new spell may be added to your character's spellbook, if your character is trained in spell casting.
   * Elixir: One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
 

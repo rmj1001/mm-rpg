@@ -35,12 +35,11 @@ Grab a piece of paper and start generating your character!
 
 1. Choose a character name. [Fantasy Name Generators](https://www.fantasynamegenerators.com/) is a good place to find inspiration.
 2. Roll abilities.
-3. Gain 1d6 Skill Points (SP) to either spend (see [Skills](https://sites.google.com/view/magick-and-mazes/player-tome/skills?authuser=0)) or save for more expensive skills.
-4. Add 4d20 gold pieces to your coin purse.
-5. Purchase Armor. Allotment: 1 armor and/or 1 shield.
-6. Write down your Armor Points (**AP**).
-7. Buy Weapons and Adventuring Gear.
-8. Generate character details (see below).
+3. Add 4d20 gold pieces to your coin purse.
+4. Purchase Armor. Allotment: 1 armor and/or 1 shield.
+5. Write down your Armor Points (**AP**).
+6. Buy Weapons and Adventuring Gear.
+7. Generate character details (see below).
 
 _**PRO TIP:**_ If you are using the digital character sheet (see above), at the bottom of the character sheet, there are 3 buttons you can click. These will roll your abilities, gold, and age for you.
 

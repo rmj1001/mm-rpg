@@ -21,22 +21,6 @@ nav_order: 7
 * Hire retainers for executive tasks
 * Train some settlers for defense and warfare
 
-## Maintaining a Realm
-
-* * *
-
-Realm Administration
-
-* Lawmaking
-* Judge Cases
-* Taxation
-* Etc.
-
-War & Realm Defense
-
-* Diplomacy
-* Building new settlements
-
 Note: All prices listed on this page are written in denominations of 1,000 GP. 50k is equivalent to 50,000 GP.
 
 ## Building a Castle
@@ -78,32 +62,20 @@ The following features may be added to a fortification for training and work. Un
 | Alchemy Lab      | Characters may add one additional elixir to their Book of Alchemy every 4 levels. |
 | Secret Passages  | Gain one extra utility skill every 4 levels.                                      |
 
-## Establishing Settlements
-
-* * *
-
-Coming soon!
-
 ## Retainers
 
 * * *
 
-Coming soon!
+Retainers are professional NPCs which serve your realm. They can be hired for a number of gold pieces per day and provide necessary administrative services. Talk to your Warden for hiring prices.
 
 ## Realm Administration
 
 * * *
 
-Coming soon!
+As the ruler of your realm, you are responsible for making laws, judging cases, collecting taxes, maintaining common defense, and more.
 
 ## War & Realm Defense
 
 * * *
 
-Coming soon!
-
-## Diplomacy
-
-* * *
-
-Coming soon!
+Make sure to hire soldiers to defend your realm from oncoming threats. You will likely want guards, infantry, calvary, archers, scouts, and other martial NPCs. Talk to your Warden for hiring prices.

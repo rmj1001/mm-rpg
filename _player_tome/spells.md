@@ -112,4 +112,4 @@ nav_order: 5
 | 99  | Wizard Mark       | Your finger can shoot a stream of ulfire-colored paint. This paint is only visible to you and can be seen at any distance, even through solid objects. Inside the front cover is a small pocket containing a thin pad of paper, listing the name and date of death of all previous owners. |
 | 100 | X-Ray Vision      | You can see through walls, dirt, clothing, etc. Long-term exposure can cause hair loss, blurry vision, and fatigue.                                                                                                                                                                        |
 
-The spells on this page is licensed under CC-BY-SA 4.0 and were originally created by Ben Milton for Knave 1e.
+These spells are licensed under CC-BY-SA 4.0 and were created by Ben Milton for Knave 2e, with edits made by Yochai Gal for Cairn.

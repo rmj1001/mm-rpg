@@ -67,17 +67,11 @@ Characters can gain back lost power points, up to their normal power score, if t
   * Long rest in safe location w/ no combat encounters
   * Eat rations
   * Drink water
-* Potions: A character can heal 1d6 POW with a potion.
-* Heal Party Member: See the magick section of the Skills page.
+* Potions: See the Elixirs page.
+* Healing Spells/Skills: See the Magick page.
 * Healing Services: These may be found in settlements but will cost gold.
 
 **Note:** Characters cannot heal if they are deprived.
-
-## Unconsciousness & Death
-
----
-
-If an unconscious character is not aided by another or healed within an hour, that character dies.
 
 ## Combat
 
@@ -113,9 +107,15 @@ Choose one of the following actions on your turn in a round of combat.
 
 ### Taking Damage
 
-* When you take damage, subtract your current Armor points from the total. This is the total damage you've taken.
-* Your character can lose POW points from combat. Each point of damage deals a -1 penalty to Power.
-* If your character loses POW points, they must roll a save against their score. If they fail, they drop unconscious. They also take the **Deprived** condition.
+* Subtract your AP from any damage dealt to you.
+* Remaining damage subtracts points from your POW score.
+* If your character loses POW points, roll POW save.
+  * Success: Do nothing.
+  * Failure: Drop unconscious, take the **Deprived** condition.
+
+### Unconsciousness & Death
+
+If an unconscious character is not aided by another or healed within an hour, that character dies.
 
 ## Advancement
 

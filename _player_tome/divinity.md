@@ -24,6 +24,7 @@ Deities may choose ONE of the following options every 4 levels instead of a mort
 
 * Increase DIV one point, up to a maximum of 20 total DIV.
 * Gain 1 divine power.
+* Gain a Mortal Play advancement option. See the [Core Rules]({{site.baseurl}}/core-rules).
 
 ## Divine Powers
 

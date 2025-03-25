@@ -121,7 +121,7 @@ If an unconscious character is not aided by another or healed within an hour, th
 
 ---
 
-## Early Play (Level 0-39)
+## Mortal Play (Level 0-39)
 
 * Levels
   * Characters start at level 0, and they gain 1 level for every game session they survive.
@@ -131,10 +131,11 @@ If an unconscious character is not aided by another or healed within an hour, th
   * [Arcana]({{site.baseurl}}/magick): One new spell may be added to your character's spellbook, if your character is trained in spell casting.
   * [Elixirs]({{site.baseurl}}/elixirs): One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
 
-## Realms (Level 20+)
+### Realms (Level 20+)
 
 Starting at 20th level, characters may establish their own sovereign realms, either as a group or individually. See the [Realms]({{site.baseurl}}/realms) page for more details.  
 
-## Deification (Level 40+)
+## Deity Play (Level 40+)
 
-At 40th level, surviving characters become so powerful that they achieve godhood. See the [Divinity]({{site.baseurl}}/divinity) page for more details.
+- At 40th level, surviving characters become so powerful that they achieve godhood. See the [Divinity]({{site.baseurl}}/divinity) page for more details.
+- You still gain levels as normal.

@@ -9,7 +9,7 @@ Magick & Mazes is a lightweight tabletop RPG inspired by a few OSR/NSR games, in
 
 ## Licenses and Attribution
 
-Magick & Mazes © 2024 by Roy Conn is licensed under CC BY-SA 4.0. To view a copy of this license, visit [https://creativecommons.org/licenses/by-sa/4.0/.](https://creativecommons.org/licenses/by-sa/4.0/)
+Magick & Mazes © 2025 by Roy Conn is licensed under CC BY-SA 4.0. To view a copy of this license, visit [https://creativecommons.org/licenses/by-sa/4.0/.](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Game Information
 

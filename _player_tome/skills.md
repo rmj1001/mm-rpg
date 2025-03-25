@@ -27,22 +27,22 @@ Each character starts with one skill. Additional skills may be added later.
 
 * * *
 
-| Skill Name          | Description                                                                                                                                       |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Arcane Spellcasting | The character speaks an incantation from their spellbook and incurs one point of fatigue.                                                         |
-| Divine Favor        | The character uses any spell on the spell list, takes two points of fatigue. Must have a patron deity.                                            |
-| Healing Hands       | Once per day, target may be healed 1d6 POW.                                                                                                       |
-| Turn Undead         | Make a MEN check. If successful, the undead foe takes 1d6 damage. **(REQUIRES: HOLY SYMBOL)**                                                     |
-| Create Holy Water   | 3 bottles of holy water are created. **(REQUIRES: 3 BOTTLES OF WATER)**                                                                           |
-| Brew Elixir         | Produces 3 bottles of an elixir found in the character's Book of Alchemy. **(REQUIRES: BOOK OF ALCHEMY,3 CLASS BOTTLES, INGREDIENTS FOR ELIXIR)** |
+| Skill Name          | Description                                                                                   | Requirements                                               |
+| ------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Arcane Spellcasting | The character speaks an incantation from their spellbook and incurs one point of fatigue.     |                                                            |
+| Divine Favor        | The character uses any spell on the spell list, takes two points of fatigue.                  | HOLY SYMBOL, PATRON DEITY                                  |
+| Divine Blessing     | Once per day, target may be healed 1d6 POW.                                                   | HOLY SYMBOL                                                |
+| Divine Curse        | Target takes 1d6 damage. You may either take a fatigue or roll a MEN check to use this skill. | HOLY SYMBOL                                                |
+| Create Holy Water   | 3 bottles of holy water are created.                                                          | 3 BOTTLES OF WATER                                         |
+| Alchemy             | Produces 3 bottles of an elixir found in the character's Book of Alchemy.                     | BOOK OF ALCHEMY, 3 BOTTLES OF WATER, ELIXIR INGREDIENTS |
 
 ## **Utilities**
 
 * * *
 
-| Skill Name   | Description                                                                                                             |
-| ------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| Detect Trap  | Character successfully finds any traps if actively searching for them.                                                  |
-| Disable Trap | The character successfully disables found easy traps.                                                                   |
-| Navigation   | The character successfully re-orients the party if lost. **(REQUIRES: COMPASS)**                                        |
-| Espionage    | The character hides and listens to nearby conversation. The character is undetectable until they re-emerge from hiding. |
+| Skill Name   | Description                                                                                                             | Requirements |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------- | ------------ |
+| Detect Trap  | Character successfully finds any traps if actively searching for them.                                                  |              |
+| Disable Trap | The character successfully disables found easy traps.                                                                   |              |
+| Navigation   | The character successfully re-orients the party if lost.                                                                | COMPASS      |
+| Espionage    | The character hides and listens to nearby conversation. The character is undetectable until they re-emerge from hiding. |              |

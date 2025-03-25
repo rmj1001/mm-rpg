@@ -12,10 +12,11 @@ nav_order: 1
 
 ---
 
-Roll under the ability or die roll range to succeed the check.
+Roll 1d20; the result should be **UNDER** your relevant ability's number.
 
-* Critical Success (1): Automatic Success
-* Critical Fumble (20): Automatic Failure
+* Critical Success (1): Automatic Success.
+* Critical Fumble (20): Automatic Failure.
+* Your Warden may optionally institute some kind of boon or mishap when critical numbers are rolled.
 
 | Ability         | Equivalents                  | Saving Throws                |
 | --------------- | ---------------------------- | ---------------------------- |
@@ -29,7 +30,7 @@ Roll under the ability or die roll range to succeed the check.
 
 Skills are special abilities that can be gained with character advancement. Unless otherwise noted:
 
-* The skill action always succeeds as long as the character is trained.
+* Skill actions always succeed if a character is trained in them.
 * Skills actions may be used an unlimited number of times per day.
 
 Skills References:
@@ -70,9 +71,9 @@ Characters can gain back lost power points, up to their normal power score, if t
 * Heal Party Member: See the magick section of the Skills page.
 * Healing Services: These may be found in settlements but will cost gold.
 
-**Note:** Characters**** cannot heal if they are deprived.
+**Note:** Characters cannot heal if they are deprived.
 
-## Death
+## Unconsciousness & Death
 
 ---
 
@@ -94,19 +95,21 @@ If an unconscious character is not aided by another or healed within an hour, th
 
 Choose one of the following actions on your turn in a round of combat.
 
-* Melee Attack (POW check): Apply target's armor points as a penalty to the roll.
-* Ranged Attack (AGI check, consume 1 arrow): Apply target's armor points as a penalty to the roll.
-  * 1 arrow is consumed with each attack regardless of success or failure.
-* Skill
-* Use Elixir or a Health Potion.
-* Parley (MEN check)
-* Attempt to reason with intelligent enemy combatants to avoid a fight.
-* Flee Battle (AGI check)
+| Action        | Ability | Notes                                                                                 | Consumable    |
+| ------------- | ------- | ------------------------------------------------------------------------------------- | ------------- |
+| Melee Attack  | POW     | -                                                                                     | -             |
+| Ranged Attack | AGI     | -                                                                                     | 1x Arrow      |
+| Skill         | -       | See the Skills page.                                                                  | -             |
+| Elixir        | -       | See the Elixirs page.                                                                 | 1x Elixir     |
+| Holy Water    | -       | Throw Holy Water at an undead creature, deals 1d6 damage.                             | 1x Holy Water |
+| Parley        | MEN     | Convince enemy combatants to ceasefire and negotiate peaceful resolution of conflict. | -             |
+| Flee Battle   | AGI     | -                                                                                     | -             |
 
 ### Attack (Melee/Ranged)
 
 * Roll weapon hit dice.
-* Reduce target’s POW by damage.
+* Reduce damage by enemy combatant's AP.
+* Reduce target’s POW by net damage.
 
 ### Taking Damage
 

@@ -71,56 +71,17 @@ Roll 1d20 and add 20. (`1d20+20`)
 
 ---
 
-Roll 1d10 for each of these tables to flesh out your character.
+Roll 1d10 for each column and write down the trait on your character sheet.
 
-### Kinsfolk
-
-1. Human
-2. Elf
-3. Dwarf
-4. Halfling
-5. Gnome
-6. Goblin
-7. Orc
-8. Giant
-9. Kobold
-10. Ogre
-
-### Frame
-
-1. Muscular
-2. Agile
-3. Spongy
-4. Gaunt
-5. Hardy
-6. Slender
-7. Small
-8. Handsome
-9. Sturdy
-10. Huge
-
-### Speech
-
-1. Abrupt
-2. Loud
-3. Secretive
-4. Monotone
-5. Conventional
-6. Raspy
-7. Precise
-8. Mousey
-9. Stammering
-10. Quiet
-
-### Reputation
-
-1. Aspiring
-2. Brute
-3. Menace
-4. Performer
-5. Credible
-6. Deadbeat
-7. Eccentric
-8. Sickening
-9. Esteemed
-10. Prudent
+| #  | Kinsfolk | Frame    | Speech       | Reputation |
+| -- | -------- | -------- | ------------ | ---------- |
+| 1  | Human    | Muscular | Abrupt       | Aspiring   |
+| 2  | Elf      | Agile    | Loud         | Brute      |
+| 3  | Dwarf    | Spongy   | Secretive    | Menace     |
+| 4  | Halfling | Gaunt    | Monotone     | Performer  |
+| 5  | Gnome    | Hardy    | Conventional | Credible   |
+| 6  | Goblin   | Slender  | Raspy        | Deadbeat   |
+| 7  | Orc      | Small    | Precise      | Eccentric  |
+| 8  | Giant    | Handsome | Mousey       | Sickening  |
+| 9  | Kobold   | Sturdy   | Stammering   | Esteemed   |
+| 10 | Ogre     | Huge     | Quiet        | Prudent    |

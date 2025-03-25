@@ -1,19 +1,16 @@
 ---
-
 title: Core Rules  
 layout: default  
 permalink: /core-rules  
 nav_order: 1
+---
+# Core Rules
 
 ---
 
-# Core Rules
-
-* * *
-
 ## Ability Checks
 
-* * *
+---
 
 * Roll under: Roll at or under the ability or die roll range to succeed the check.
 * Critical Rolls: Automatic success/failure for ability checks when the number is rolled.
@@ -30,16 +27,21 @@ nav_order: 1
 
 ## Skills
 
-* * *
+---
 
 Skills are special abilities that can be gained with character advancement. Unless otherwise noted:
 
 * The skill action always succeeds as long as the character is trained.
 * Skills actions may be used an unlimited number of times per day.
 
+Skills References:
+
+* [Mundane Skills](./skills.md)
+* [Magick](./magick.md)
+
 ## Character Needs
 
-* * *
+---
 
 Your character has certain needs that need to be met. Failing to meet any of these needs daily results in taking the "Deprived" condition.
 
@@ -58,7 +60,7 @@ Players with the **Deprived** condition must seek healing services in a settleme
 
 ## Healing
 
-* * *
+---
 
 Characters can gain back lost power points, up to their normal power score, if they receive healing services or take time to intentionally rest.
 
@@ -74,13 +76,13 @@ Characters can gain back lost power points, up to their normal power score, if t
 
 ## Death
 
-* * *
+---
 
 If an unconscious character is not aided by another or healed within an hour, that character dies.
 
 ## Combat
 
-* * *
+---
 
 ### Initiative
 
@@ -97,7 +99,7 @@ Choose one of the following actions on your turn in a round of combat.
 * Melee Attack (POW check): Apply target's armor points as a penalty to the roll.
 * Ranged Attack (AGI check, consume 1 arrow): Apply target's armor points as a penalty to the roll.
   * 1 arrow is consumed with each attack regardless of success or failure.
-* Skill: See Skills.
+* Skill: See [Skills](./skills.md).
 * Use Elixir or a Health Potion.
 * Parley (MEN check)
 * Attempt to reason with intelligent enemy combatants to avoid a fight.
@@ -116,7 +118,7 @@ Choose one of the following actions on your turn in a round of combat.
 
 ## Advancement
 
-* * *
+---
 
 ## Early Play (Level 0-19)
 
@@ -124,14 +126,14 @@ Choose one of the following actions on your turn in a round of combat.
   * Characters start at level 0, and they gain 1 level for every game session they survive.
 * Power-ups: Every 4th level (level 4, 8, 12, etc), characters may choose one of the following boosts:
   * Abilities: One ability may be increased by one point, not exceeding 19 points for that ability.
-  * Skill Training: The character may acquire 1 new skill.
-  * Spellbook: One new spell may be added to your character's spellbook, if your character is trained in spell casting.
-  * Elixir: One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
+  * [Skill Training](./skills.md): The character may acquire 1 new skill.
+  * [Spellbook](./magick.md): One new spell may be added to your character's spellbook, if your character is trained in spell casting.
+  * [Elixir](./elixirs.md): One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
 
 ## Realms (Level 20+)
 
-Starting at 20th level, characters may establish their own sovereign realms, either as a group or individually. See the Realms page for more details.  
+Starting at 20th level, characters may establish their own sovereign realms, either as a group or individually. See the [Realms](./realms.md) page for more details.  
 
 ## Deification (Level 40+)
 
-At 40th level, surviving characters become so powerful that they achieve godhood. See the Divinity page for more details.
+At 40th level, surviving characters become so powerful that they achieve godhood. See the [Divinity](./divinity.md) page for more details.

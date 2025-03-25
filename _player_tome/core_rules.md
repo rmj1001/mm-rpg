@@ -36,8 +36,8 @@ Skills are special abilities that can be gained with character advancement. Unle
 
 Skills References:
 
-* [Mundane Skills](./skills.md)
-* [Magick](./magick.md)
+* [Skills]({{site.baseurl}}/skills)
+* [Magick]({{site.baseurl}}/magick)
 
 ## Character Needs
 
@@ -99,7 +99,7 @@ Choose one of the following actions on your turn in a round of combat.
 * Melee Attack (POW check): Apply target's armor points as a penalty to the roll.
 * Ranged Attack (AGI check, consume 1 arrow): Apply target's armor points as a penalty to the roll.
   * 1 arrow is consumed with each attack regardless of success or failure.
-* Skill: See [Skills](./skills.md).
+* Skill
 * Use Elixir or a Health Potion.
 * Parley (MEN check)
 * Attempt to reason with intelligent enemy combatants to avoid a fight.
@@ -126,14 +126,14 @@ Choose one of the following actions on your turn in a round of combat.
   * Characters start at level 0, and they gain 1 level for every game session they survive.
 * Power-ups: Every 4th level (level 4, 8, 12, etc), characters may choose one of the following boosts:
   * Abilities: One ability may be increased by one point, not exceeding 19 points for that ability.
-  * [Skill Training](./skills.md): The character may acquire 1 new skill.
-  * [Spellbook](./magick.md): One new spell may be added to your character's spellbook, if your character is trained in spell casting.
-  * [Elixir](./elixirs.md): One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
+  * [Skills]({{site.baseurl}}/skills): The character may acquire 1 new skill.
+  * [Arcana]({{site.baseurl}}/magick): One new spell may be added to your character's spellbook, if your character is trained in spell casting.
+  * [Elixirs]({{site.baseurl}}/elixirs): One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
 
 ## Realms (Level 20+)
 
-Starting at 20th level, characters may establish their own sovereign realms, either as a group or individually. See the [Realms](./realms.md) page for more details.  
+Starting at 20th level, characters may establish their own sovereign realms, either as a group or individually. See the [Realms]({{site.baseurl}}/realms) page for more details.  
 
 ## Deification (Level 40+)
 
-At 40th level, surviving characters become so powerful that they achieve godhood. See the [Divinity](./divinity.md) page for more details.
+At 40th level, surviving characters become so powerful that they achieve godhood. See the [Divinity]({{site.baseurl}}/divinity) page for more details.

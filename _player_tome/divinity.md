@@ -25,19 +25,21 @@ Deities may choose ONE of the following options every 4 levels instead of a mort
 * Increase DIV one point, up to a maximum of 20 total DIV.
 * Gain 1 divine power.
 
-**Note:** A character may only attain ONE perfected divine power, unless the Warden rules otherwise.  
-
 ## Divine Powers
 
 ---
 
-| Power                            | Description                                                                                                                                                                      |
-| -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Erase                            | Once per day, You may fully erase one mortal being (DIV check or 1 Fatigue). Erased beings fully cease to exist.                                                                 |
-| Divine Healing                   | Target's POW is fully restored. (DIV check or 1 Fatigue)                                                                                                                         |
-| Divine Avatar                    | You create an extra avatar you control (DIV check or 2 Fatigue).                                                                                                                 |
-| Divine Magick                    | All spells may be cast by you once per day without taking a fatigue.                                                                                                             |
-| **Perfected Divine Power** | Permanently remove any limitations, consequences, or requirements from another Divine Power. The character must have acquired all divine powers before beginning to perfect one. |
+| Power                            | Fatigue | Description                                                                                  |
+| -------------------------------- | ------- | -------------------------------------------------------------------------------------------- |
+| Erase                            | 1       | Once per day, You may fully erase one mortal being. Erased beings fully cease to exist.      |
+| Divine Healing                   | 1       | Target's POW is fully restored.                                                              |
+| Divine Avatar                    | 2       | You create an extra avatar you control.                                                      |
+| Divine Magick                    | -       | All spells may be cast by you once per day without taking a fatigue.                         |
+| **Perfected Divine Power** | -       | Permanently remove any limitations, consequences, or requirements from another Divine Power. |
+
+**Fatigue Note:** Divine powers that create Fatigue may instead be attempted with a DIV check. A critical failure results in the Fatigue still being taken.
+
+**Perfected DP Note:** A character may only attain ONE perfected divine power, unless the Warden rules otherwise. All other Divine Powers must be trained first before you may perfect one.
 
 ## Divine Avatars
 

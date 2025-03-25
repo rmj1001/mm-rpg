@@ -4,19 +4,18 @@ layout: default
 permalink: /magick
 nav_order: 5
 ---
-
 # Magick
 
 ---
 
-| Skill             | Description                                                               | Fatigue   | Requirements                                            |
-| ----------------- | ------------------------------------------------------------------------- | --------- | ------------------------------------------------------- |
-| Arcana            | The character speaks an incantation from their spellbook.                 | 1 Fatigue | Spellbook or Spell Scroll (1 use/scroll)                |
-| Divine Favor      | The character uses any spell on the spell list.                           | 2 Fatigue | Holy Symbol & Patron Deity                              |
-| Blessing          | Target is healed 1d6 POW.                                                 | 1 Fatigue | Holy Symbol & Patron Deity                              |
-| Curse             | Target takes 1d6 damage.                                                  | 1 Fatigue | Holy Symbol & Patron Deity                              |
-| Create Holy Water | Produce 3 bottles of Holy Water.                                          | -         | 3 Bottles of Water & Patron Deity                       |
-| Alchemy           | Produces 3 bottles of an elixir found in the character's Book of Alchemy. | -         | Book of Alchemy, Elixir Ingredients, 3 Bottles of Water |
+| Skill             | Fatigue   | Description                                                               | Requirements                                            |
+| ----------------- | --------- | ------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Arcana            | 1 Fatigue | The character speaks an incantation from their spellbook.                 | Spellbook or Spell Scroll (1 use/scroll)                |
+| Divine Favor      | 2 Fatigue | The character uses any spell on the spell list.                           | Holy Symbol & Patron Deity                              |
+| Blessing          | 1 Fatigue | Target is healed 1d6 POW.                                                 | Holy Symbol & Patron Deity                              |
+| Curse             | 1 Fatigue | Target takes 1d6 damage.                                                  | Holy Symbol & Patron Deity                              |
+| Create Holy Water |           | Produce 3 bottles of Holy Water.                                          | 3 Bottles of Water & Patron Deity                       |
+| Alchemy           |           | Produces 3 bottles of an elixir found in the character's Book of Alchemy. | Book of Alchemy, Elixir Ingredients, 3 Bottles of Water |
 
 **Note:** Magick skills that create Fatigue may instead be attempted with a MEN check. A critical failure results in the Fatigue still being taken.
 

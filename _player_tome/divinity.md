@@ -16,14 +16,8 @@ At 40th level, surviving characters become so powerful that they achieve godhood
 * All abilities are increased to 19.
 * The character gains 2 additional mortal skills.
 * The character no longer needs food and water to maintain or heal POW.
-* You do not need to roll a POW save when you take damage. Rather, once you drop to 0 POW, your avatar is destroyed. You must wait 1 week to form a new one.
-* The character gains a new ability called "Divinity", or DIV.
-
-## Divinity Ability
-
-* * *
-
-Deified characters gain a new ability, "Divinity", or DIV for short. At 40th level, the character rolls 3d6 to determine their initial DIV score.  
+* You do not need to roll a POW save when you take damage.
+* The character gains a new ability called "Divinity", or DIV. Roll 3d6 to determine your initial DIV.
 
 ## Leveling Up
 
@@ -40,10 +34,17 @@ Deities may choose ONE of the following options every 4 levels instead of a mort
 
 * * *
 
-| Power                      | Description                                                                                                                                       |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Erase                      | Once per day, You may fully erase one mortal being (requires DIV check). This destroys their body and soul, they cannot move on to the afterlife. |
-| Divine Healing             | Once per day, target character's POW is fully restored (requires DIV check).                                                                      |
-| Divine Multipresence       | Once per day, you create an extra body you control. The body is permanent until it drops to 0 POW.                                                |
-| Divine Magick              | You may cast each spell once per day.                                                                                                             |
-| **Perfected Divine Power** | Permanently remove any limitations from another Divine Power. The character must have acquired all divine powers before beginning to perfect one. |
+| Power                      | Description                                                                                                                                                                      |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Erase                      | Once per day, You may fully erase one mortal being (DIV check or 1 Fatigue). Erased beings fully cease to exist.                                                                 |
+| Divine Healing             | Target's POW is fully restored. (DIV check or 1 Fatigue)                                                                                                                         |
+| Divine Avatar              | You create an extra avatar you control (DIV check or 2 Fatigue).                                                                                                                 |
+| Divine Magick              | All spells may be cast by you once per day without taking a fatigue.                                                                                                             |
+| **Perfected Divine Power** | Permanently remove any limitations, consequences, or requirements from another Divine Power. The character must have acquired all divine powers before beginning to perfect one. |
+
+## Divine Avatars
+
+* As a divine being, your original body becomes your first Avatar. Your existence is not dependent on this avatar's continued life.
+* Divine avatars all start with 19 POW, AGI, and MEN scores, but their DIV score is linked to your character's DIV since they are not separate persons.
+* Divine avatars are permanent until either they drop to 0 POW, or you decide to erase an avatar.
+* If you lose all of your avatars, you are disembodied and must wait 1 week to form a new prime avatar.

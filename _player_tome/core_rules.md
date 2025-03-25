@@ -12,18 +12,16 @@ nav_order: 1
 
 ---
 
-* Roll under: Roll at or under the ability or die roll range to succeed the check.
-* Critical Rolls: Automatic success/failure for ability checks when the number is rolled.
-  * Success: 1
-  * Failure: 20
-* Equivalents:
-  * Power (POW): Strength/Constitution
-  * Agility (AGI): Dexterity
-  * Mentality (MEN): Intelligence, Wisdom, Charisma
-* Saving Throws:
-  * STR: Save against sickness/damage
-  * AGI: Save against breath weapons or projectiles (arrows not included)
-  * MEN: Save against spells
+Roll under the ability or die roll range to succeed the check.
+
+* Critical Success (1): Automatic Success
+* Critical Fumble (20): Automatic Failure
+
+| Ability         | Equivalents                  | Saving Throws                |
+| --------------- | ---------------------------- | ---------------------------- |
+| Power (POW)     | Strength/Constitution        | Damage, Sickness, Poison     |
+| Agility (AGI)   | Dexterity                    | Projectiles & Breath Weapons |
+| Mentality (MEN) | Intelligence/Wisdom/Charisma | Magick                       |
 
 ## Skills
 
@@ -125,7 +123,7 @@ Choose one of the following actions on your turn in a round of combat.
 * Levels
   * Characters start at level 0, and they gain 1 level for every game session they survive.
 * Power-ups: Every 4th level (level 4, 8, 12, etc), characters may choose one of the following boosts:
-  * Abilities: One ability may be increased by one point, not exceeding 19 points for that ability.
+  * Abilities: One ability may be increased by one point, not exceeding 20 points for that ability.
   * [Skills]({{site.baseurl}}/skills): The character may acquire 1 new skill.
   * [Arcana]({{site.baseurl}}/magick): One new spell may be added to your character's spellbook, if your character is trained in spell casting.
   * [Elixirs]({{site.baseurl}}/elixirs): One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.

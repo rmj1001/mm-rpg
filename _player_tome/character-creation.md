@@ -4,14 +4,13 @@ layout: default
 permalink: /character-creation
 nav_order: 2
 ---
-
 # Character Creation
 
-* * *
+---
 
 ## Character Sheet
 
-* * *
+---
 
 In the true spirit of old-school play, we recommend making your own character sheet. This can be done on notebook paper, letter-sized printer paper, even an index card! Here's a few guidelines that will help you design your sheet:
 
@@ -19,10 +18,10 @@ In the true spirit of old-school play, we recommend making your own character sh
 - The second page can be your character's equipment and skills.
   - *Pro Tip:* Number down the lines for the number of equipment slots your character has.
 - If your character eventually takes on a spellbook and casts spells, use a third page to note down his trained spells.
-  
+
 ## Creating a Character
 
-* * *
+---
 
 Grab a piece of paper and start generating your character!
 
@@ -34,11 +33,9 @@ Grab a piece of paper and start generating your character!
 6. Buy [Weapons and Adventuring Gear]({{site.baseurl}}/market).
 7. Generate character details (see below).
 
-***PRO TIP:*** If you are using the digital character sheet (see above), at the bottom of the character sheet, there are 3 buttons you can click. These will roll your abilities, gold, and age for you.
-
 ## Abilities
 
-* * *
+---
 
 Roll 3d6 each. At the end, you may optionally swap two abilities.
 
@@ -48,13 +45,13 @@ Roll 3d6 each. At the end, you may optionally swap two abilities.
 
 ## Armor
 
-* * *
+---
 
 Equipped armor grants the user armor points, which provide protection against some damage during combat.
 
 ## Inventory
 
-* * *
+---
 
 All items take up an inventory slot but the quantity of the item may vary inside the slot.
 
@@ -66,13 +63,13 @@ All items take up an inventory slot but the quantity of the item may vary inside
 
 ## Age
 
-* * *
+---
 
 Roll 1d20 and add 20. (`1d20+20`)
 
 ## Character Traits
 
-* * *
+---
 
 Roll 1d10 for each of these tables to flesh out your character.
 

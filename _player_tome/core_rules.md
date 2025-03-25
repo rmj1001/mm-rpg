@@ -121,7 +121,7 @@ If an unconscious character is not aided by another or healed within an hour, th
 
 ---
 
-## Early Play (Level 0-19)
+## Early Play (Level 0-39)
 
 * Levels
   * Characters start at level 0, and they gain 1 level for every game session they survive.

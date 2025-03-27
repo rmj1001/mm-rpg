@@ -41,9 +41,11 @@ Skills References:
 * [Skills]({{site.baseurl}}/skills)
 * [Magick]({{site.baseurl}}/magick)
 
-## Daily Upkeep
+## Character Health
 
 ---
+
+### Daily Needs
 
 Your character has certain needs that need to be met each day.
 
@@ -51,7 +53,7 @@ Your character has certain needs that need to be met each day.
 * Water/Liquids
 * Sleep (8 hours/day)
 
-If you fail to maintain daily upkeep, you take the **Deprived** condition.
+If you fail to meet your daily needs, you take the **Deprived** condition.
 
 ### Fatigue
 
@@ -64,11 +66,11 @@ If you fail to maintain daily upkeep, you take the **Deprived** condition.
 * You cannot heal without magick or elixirs if they are deprived.
 * You are no longer deprived if you take one day of intentional rest.
 
-## Healing
+### Healing
 
 ---
 
-* Resting: Regain 1 POW point and remove 1 Fatigue per day if you maintain daily upkeep.
+* Resting: Regain 1 POW point and remove 1 Fatigue per day if you meet your daily needs.
   * This does not work if you are **Deprived**.
 * Potions: See the Alchemy page.
 * Healing Spells/Skills: See the Magick page.

@@ -14,9 +14,22 @@ nav_order: 8
 ## Becoming a Celestial
 
 * All abilities (POW, AGI, MEN) are increased to 20.
-* You no longer need food, water, or rests to heal.
+* You gain a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score.
+
+**Note:** References to `#(SPI)` indicate using your current SPI score.
+
+## Celestial Life
+
+---
+
+* Your SPI represents your celestial essence.
+* Your inventory space is now functionally unlimited.
+  * You can summon or store items in a special pocket dimension.
+* You no longer need food, water, or rests to heal. Deprivation no longer affects you.
 * You no longer roll a POW save when you take damage.
-* You gain a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score. This score represents your celestial essence.
+* Fatigue Changes
+  * Fatigue is tied to your celestial essence, not your avatar(s). It is no longer bound to your inventory.
+  * When you take a Fatigue, temporarily reduce your SPI score by that Fatigue, unless doing so would reduce your SPI to 0.
 
 ## Advancement
 
@@ -32,27 +45,28 @@ Celestials may choose ONE of the following options every 4 levels instead of a m
 
 ---
 
-| Power                               | Fatigue | Description                                                                           |
-| ----------------------------------- | ------- | ------------------------------------------------------------------------------------- |
-| Celestial Nullification             | 1       | You destroy target mortal being. Nullified beings cease to exist entirely.            |
-| Celestial Healing                  | 1       | Target's POW is fully restored.                                                       |
-| Celestial Avatar                   | 2       | You create an extra avatar you control.                                               |
-| Celestial Magick                    | -       | All spells may be cast by you once per day without taking a fatigue.                  |
-| **Perfected Celestial Power** | -       | Permanently remove any limitations, consequences, or requirements from another power. |
+| Power                               | Consequence         | Description                                                                           |
+| ----------------------------------- | ------------------- | ------------------------------------------------------------------------------------- |
+| Celestial Nullification             | 2 Fatigue           | You destroy target mortal being. Nullified beings cease to exist entirely.            |
+| Celestial Healing                  | 1 Fatigue           | Target's POW is fully restored.                                                       |
+| Celestial Avatar                   | 2 Fatigue           | You create an extra avatar you control.                                               |
+| Celestial Magick                    | -                   | All spells may be cast by you once per day without taking a fatigue.                  |
+| Celestial Burn                      | Destroy all avatars | Kill up to `#(SPI)` target mortal beings in an instant.                            |
+| **Perfected Celestial Power** | -                   | Permanently remove any limitations, consequences, or requirements from another power. |
 
-**Fatigue Notes:**
+### Powers Notes
 
 * Powers that create Fatigue may instead be attempted with a SPI check.
 * A critical failure results in the Fatigue still being taken.
 
-**Perfected Power Notes:**
+### Perfected Power Notes
 
-* A character may only attain ONE perfected power, unless the Warden rules otherwise.
-* All other powers must be trained first before you may perfect one.
+* All celestial powers must be gained first before you may perfect one.
+* A character may only perfect ONE celestial power, unless the Warden rules otherwise.
 
 ## Celestial Avatars
 
-* As a celestial, your original body becomes your first Avatar. Your existence is no longer tied to your body.
-* All new Avatars start with a 20 score for all abilities (POW, AGI, MEN) except for SPI, which is shared between all avatars.
+* As a celestial, your original body becomes your first Avatar.
+* All new Avatars start with a 20 score for all abilities (POW, AGI, MEN) except for SPI.
 * Avatars are permanent until they drop to 0 POW or you erase them.
 * If you lose all of your avatars, you are disembodied and must wait 1 week to form a new prime avatar.

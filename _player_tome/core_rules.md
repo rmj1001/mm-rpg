@@ -9,7 +9,7 @@ nav_order: 1
 ---
 
 * TOC
-{:toc}
+  {:toc}
 
 ## Ability Checks
 
@@ -124,7 +124,7 @@ If an unconscious character is not aided by another or healed within an hour, th
 
 ---
 
-## Mortal Play (Level 0-39)
+### Mortal Play (Level 0-39)
 
 * Levels
   * Characters start at level 0, and they gain 1 level for every game session they survive.
@@ -138,7 +138,7 @@ If an unconscious character is not aided by another or healed within an hour, th
 
 Starting at 20th level, characters may establish their own sovereign realms individually or as a group. See the [Realms]({{site.baseurl}}/realms) page for more details.  
 
-## Deity Play (Level 40+)
+### Deity Play (Level 40+)
 
 - At 40th level, surviving characters become so powerful that they achieve godhood. See the [Divinity]({{site.baseurl}}/divinity) page for more details.
 - You still gain levels as normal.

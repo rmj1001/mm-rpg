@@ -1,7 +1,7 @@
 ---
-title: Elixirs
+title: Alchemy
 layout: default
-permalink: /elixirs
+permalink: /alchemy
 nav_order: 6
 ---
 # Alchemy

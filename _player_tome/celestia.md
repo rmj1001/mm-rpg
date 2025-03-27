@@ -19,7 +19,7 @@ At 40th level, surviving characters become so powerful that they achieve godhood
 * The character gains 2 additional mortal skills.
 * The character no longer needs food and water to maintain or heal POW.
 * You do not need to roll a POW save when you take damage.
-* The character gains a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial DIV.
+* The character gains a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score.
 
 ## Leveling Up
 

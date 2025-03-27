@@ -14,8 +14,8 @@ nav_order: 8
 ## Becoming a Celestial
 
 * All abilities are increased to 20.
-* Youno longer needs food, water, or rests to heal.
-* You do not need to roll a POW save when you take damage.
+* You no longer need food, water, or rests to heal.
+* You no longer roll a POW save when you take damage.
 * You gain a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score.
 
 ## Leveling Up

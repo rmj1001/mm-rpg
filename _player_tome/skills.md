@@ -11,7 +11,7 @@ nav_order: 4
 * TOC
 {:toc}
 
-## **Combat**
+## Combat
 
 ---
 
@@ -25,7 +25,7 @@ Each character starts with one skill. Additional skills may be added later.
 | Flaming Arrow | If the character makes a successful AGI check, the damage dice is promoted (ex. 1d6 -> 1d8) |
 | Precise Aim   | A ranged attack may be rerolled once.                                                       |
 
-## **Utilities**
+## Utilities
 
 ---
 

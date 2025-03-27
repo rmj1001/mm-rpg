@@ -11,16 +11,7 @@ nav_order: 6
 * TOC
 {:toc}
 
-## **Ingredients**
-
----
-
-All elixirs on this page require the following ingredients. Other ingredients are determined at the Warden's discretion.
-
-* 3 Glass Bottles
-* Water
-
-## **Dosing**
+## Dosing
 
 ---
 
@@ -40,3 +31,12 @@ Potions take effect when they are drunk or touch a target by some means (splashi
 | Mentality\* | Add 1d4 MEN points, up to 20 total MEN, for one day. |
 
 \* The effects of this potion are lost if a Potion of Power, Agility, or Mentality is taken.
+
+## Ingredients
+
+---
+
+All elixirs on this page require the following ingredients. Other ingredients are determined at the Warden's discretion.
+
+* 3 Glass Bottles
+* Water

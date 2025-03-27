@@ -68,8 +68,6 @@ If you fail to meet your daily needs, you take the **Deprived** condition.
 
 ### Healing
 
----
-
 * Resting: Regain 1 POW point and remove 1 Fatigue per day if you meet your daily needs.
   * This does not work if you are **Deprived**.
 * Potions: See the Alchemy page.

@@ -129,7 +129,7 @@ If an unconscious character is not aided by another or healed within an hour, th
   * Abilities: One ability may be increased by one point, not exceeding 20 points for that ability.
   * [Skills]({{site.baseurl}}/skills): The character may acquire 1 new skill.
   * [Arcana]({{site.baseurl}}/magick): One new spell may be added to your character's spellbook, if your character is trained in spell casting.
-  * [Elixirs]({{site.baseurl}}/elixirs): One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
+  * [Elixirs]({{site.baseurl}}/alchemy): One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
 
 ### Realms (Level 20+)
 

@@ -4,7 +4,7 @@ layout: default
 permalink: /elixirs
 nav_order: 6
 ---
-# Elixirs
+# Alchemy
 
 ---
 
@@ -23,7 +23,7 @@ All elixirs on this page require the following ingredients. Other ingredients ar
 
 Potions take effect when they are drunk or touch a target by some means (splashing, dipped arrows/weapons, etc). If the potion takes effect for a target, assume the full potion has been consumed by the effort.
 
-## **Potions**
+## Elixirs
 
 ---
 

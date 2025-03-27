@@ -34,7 +34,7 @@ Roll 1d20; the result should be **UNDER** your relevant ability's number.
 Skills are special abilities that can be gained with character advancement. Unless otherwise noted:
 
 * Skill actions always succeed if a character is trained in them.
-* Skills actions may be used an unlimited number of times per day.
+* Unless otherwise indicated, skills give you one fatigue when used.
 
 Skills References:
 

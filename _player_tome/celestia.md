@@ -31,7 +31,8 @@ nav_order: 8
 * You no longer roll a POW save when you take damage.
 * Fatigue Changes
   * Fatigue is tied to your celestial essence, not your avatar(s). It is no longer bound to your inventory.
-  * When you take a Fatigue, temporarily reduce your SPI score by that Fatigue, unless doing so would reduce your SPI to 0.
+  * When you take a Fatigue, temporarily reduce your SPI score by that Fatigue, unless doing so would reduce your SPI to 0. 
+  * ***Mortal skills no longer give you fatigue.***
 
 ## Advancement
 

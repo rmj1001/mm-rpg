@@ -140,5 +140,5 @@ Starting at 20th level, characters may establish their own sovereign realms indi
 
 ### Deity Play (Level 40+)
 
-- At 40th level, surviving characters become so powerful that they achieve godhood. See the [Divinity]({{site.baseurl}}/divinity) page for more details.
-- You still gain levels as normal.
+* At 40th level, surviving characters become so powerful that they achieve godhood. See the [Divinity]({{site.baseurl}}/divinity) page for more details.
+* You still gain levels as normal.

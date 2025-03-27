@@ -67,7 +67,7 @@ Characters can gain back lost power points, up to their normal power score, if t
   * Long rest in safe location w/ no combat encounters
   * Eat rations
   * Drink water
-* Potions: See the Elixirs page.
+* Potions: See the Alchemy page.
 * Healing Spells/Skills: See the Magick page.
 * Healing Services: These may be found in settlements but will cost gold.
 
@@ -80,10 +80,10 @@ Characters can gain back lost power points, up to their normal power score, if t
 ### Initiative
 
 * Group initiative: 1d6 (players vs enemies)
-* Group with higher role attacks first
-* Initiative tie means Warden re-rolls.
+* Group with higher roll attacks first
+* Initiative tie: Warden re-rolls.
 * Re-roll initiative after each round of combat.
-* Large Parties: Recommended to take turns going clockwise resolving combat during Party’s turn in combat.
+* Large Parties: Take turns going clockwise resolving combat during Party’s turn in combat.
 
 ### Combat Actions
 
@@ -94,7 +94,7 @@ Choose one of the following actions on your turn in a round of combat.
 | Melee Attack  | POW     | -                                                                                     | -             |
 | Ranged Attack | AGI     | -                                                                                     | 1x Arrow      |
 | Skill         | -       | See the Skills page.                                                                  | -             |
-| Elixir        | -       | See the Elixirs page.                                                                 | 1x Elixir     |
+| Elixir        | -       | See the Alchemy page.                                                                | 1x Elixir     |
 | Holy Water    | -       | Throw Holy Water at an undead creature, deals 1d6 damage.                             | 1x Holy Water |
 | Parley        | MEN     | Convince enemy combatants to ceasefire and negotiate peaceful resolution of conflict. | -             |
 | Flee Battle   | AGI     | -                                                                                     | -             |
@@ -128,12 +128,12 @@ If an unconscious character is not aided by another or healed within an hour, th
 * Power-ups: Every 4th level (level 4, 8, 12, etc), characters may choose one of the following boosts:
   * Abilities: One ability may be increased by one point, not exceeding 20 points for that ability.
   * [Skills]({{site.baseurl}}/skills): The character may acquire 1 new skill.
-  * [Arcana]({{site.baseurl}}/magick): One new spell may be added to your character's spellbook, if your character is trained in spell casting.
-  * [Elixirs]({{site.baseurl}}/alchemy): One new elixir may be added to your character's Book of Alchemy, if your character is trained in alchemy.
+  * [Arcana]({{site.baseurl}}/magick): One new spell may be added to your character's Spellbook if your character is trained in Arcana.
+  * [Alchemy]({{site.baseurl}}/alchemy): One new elixir may be added to your character's Book of Alchemy if your character is trained in Alchemy.
 
 ### Realms (Level 20+)
 
-Starting at 20th level, characters may establish their own sovereign realms, either as a group or individually. See the [Realms]({{site.baseurl}}/realms) page for more details.  
+Starting at 20th level, characters may establish their own sovereign realms individually or as a group. See the [Realms]({{site.baseurl}}/realms) page for more details.  
 
 ## Deity Play (Level 40+)
 

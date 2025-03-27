@@ -8,6 +8,11 @@ nav_order: 8
 
 ---
 
+* TOC
+{:toc}
+
+## Overview
+
 At 40th level, surviving characters become so powerful that they achieve godhood.
 
 * All abilities are increased to 20.

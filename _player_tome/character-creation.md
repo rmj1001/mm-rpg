@@ -8,6 +8,9 @@ nav_order: 2
 
 ---
 
+* TOC
+{:toc}
+
 ## Character Sheet
 
 ---

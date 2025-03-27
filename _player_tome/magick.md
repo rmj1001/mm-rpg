@@ -8,6 +8,11 @@ nav_order: 5
 
 ---
 
+* TOC
+{:toc}
+
+## Skills
+
 | Skill          | Fatigue   | Description                                                                                  | Requirements                                            |
 | -------------- | --------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
 | Arcana         | 1 Fatigue | The character speaks an incantation from their spellbook.                                    | Spellbook or Spell Scroll (1 use/scroll)                |

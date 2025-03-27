@@ -11,6 +11,9 @@ nav_order: 7
 
 * * *
 
+* TOC
+{:toc}
+
 ## Building a Realm
 
 * * *

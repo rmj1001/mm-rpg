@@ -8,6 +8,9 @@ nav_order: 6
 
 ---
 
+* TOC
+{:toc}
+
 ## **Ingredients**
 
 ---

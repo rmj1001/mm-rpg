@@ -31,9 +31,9 @@ Roll 1d20; the result should be **UNDER** your relevant ability's number.
 
 ---
 
-Skills are special abilities that can be gained with character advancement. Unless otherwise noted:
+Skills are special abilities that can be gained with advancement. Unless otherwise noted:
 
-* Skill actions always succeed if a character is trained in them.
+* Skill actions always succeed you're trained in them.
 * Unless otherwise indicated, skills give you 1 Fatigue when used.
 
 Skills References:
@@ -41,40 +41,38 @@ Skills References:
 * [Skills]({{site.baseurl}}/skills)
 * [Magick]({{site.baseurl}}/magick)
 
-## Character Needs
+## Daily Upkeep
 
 ---
 
-Your character has certain needs that need to be met. Failing to meet any of these needs daily results in taking the "Deprived" condition.
+Your character has certain needs that need to be met each day.
 
-* Daily Rations
-* Water or liquids
+* Rations (1/day)
+* Water/Liquids
+* Sleep (8 hours/day)
+
+If you fail to maintain daily upkeep, you take the **Deprived** condition.
 
 ### Fatigue
 
 * Each point of Fatigue takes up one slot of inventory.
-* One point of Fatigue can be removed with one long rest, ~8 hours.
-* If you would take a point of Fatigue, but you do not have empty inventory slots, you must drop one item per new point of Fatigue.
+* If your inventory is full, you must drop one item per new point of Fatigue taken.
 
-### Deprived
+### Deprivation
 
-Players with the **Deprived** condition must seek healing services in a settlement before they can heal or remove fatigue.
+* Fatigue cannot be removed if your character is deprived.
+* You cannot heal without magick or elixirs if they are deprived.
+* You are no longer deprived if you take one day of intentional rest.
 
 ## Healing
 
 ---
 
-Characters can gain back lost power points, up to their normal power score, if they receive healing services or take time to intentionally rest.
-
-* Resting: Regain 1 POW point and remove 1 fatigue per day if all of the following conditions are met:
-  * Long rest in safe location w/ no combat encounters
-  * Eat rations
-  * Drink water
+* Resting: Regain 1 POW point and remove 1 Fatigue per day if you maintain daily upkeep.
+  * This does not work if you are **Deprived**.
 * Potions: See the Alchemy page.
 * Healing Spells/Skills: See the Magick page.
 * Healing Services: These may be found in settlements but will cost gold.
-
-**Note:** Characters cannot heal if they are deprived.
 
 ## Combat
 
@@ -129,7 +127,7 @@ If an unconscious character is not aided by another or healed within an hour, th
 * Levels
   * Characters start at level 0, and they gain 1 level for every game session they survive.
 * Power-ups: Every 4th level (level 4, 8, 12, etc), characters may choose one of the following boosts:
-  * Abilities: One ability may be increased by one point, not exceeding 20 points for that ability.
+  * Abilities: One ability (POW, AGI, MEN) may be increased by one point, not exceeding 20 points for that ability.
   * [Skills]({{site.baseurl}}/skills): The character may acquire 1 new skill.
   * [Arcana]({{site.baseurl}}/magick): One new spell may be added to your character's Spellbook if your character is trained in Arcana.
   * [Alchemy]({{site.baseurl}}/alchemy): One new elixir may be added to your character's Book of Alchemy if your character is trained in Alchemy.

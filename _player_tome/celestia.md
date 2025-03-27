@@ -16,7 +16,7 @@ nav_order: 8
 * All abilities (POW, AGI, MEN) are increased to 20.
 * You no longer need food, water, or rests to heal.
 * You no longer roll a POW save when you take damage.
-* You gain a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score.
+* You gain a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score. This score represents your celestial essence.
 
 ## Advancement
 
@@ -53,6 +53,6 @@ Celestials may choose ONE of the following options every 4 levels instead of a m
 ## Celestial Avatars
 
 * As a celestial, your original body becomes your first Avatar. Your existence is no longer tied to your body.
-* All new Avatars start with a 20 score for all abilities (POW, AGI, MEN) except for SPI, which is shared between all avatars, since your SPI is your essence.
+* All new Avatars start with a 20 score for all abilities (POW, AGI, MEN) except for SPI, which is shared between all avatars.
 * Avatars are permanent until they drop to 0 POW or you erase them.
 * If you lose all of your avatars, you are disembodied and must wait 1 week to form a new prime avatar.

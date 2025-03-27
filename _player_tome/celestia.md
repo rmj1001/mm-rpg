@@ -11,21 +11,18 @@ nav_order: 8
 * TOC
 {:toc}
 
-## Overview
-
-At 40th level, surviving characters become so powerful that they achieve godhood.
+## Becoming a Celestial
 
 * All abilities are increased to 20.
-* The character gains 2 additional mortal skills.
-* The character no longer needs food and water to maintain or heal POW.
+* Youno longer needs food, water, or rests to heal.
 * You do not need to roll a POW save when you take damage.
-* The character gains a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score.
+* You gain a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score.
 
 ## Leveling Up
 
 ---
 
-Deities may choose ONE of the following options every 4 levels instead of a mortal level up option:
+Celestials may choose ONE of the following options every 4 levels instead of a mortal level up option:
 
 * Increase SPI one point, up to a maximum of 20 total SPI.
 * Gain 1 celestial power.
@@ -55,7 +52,7 @@ Deities may choose ONE of the following options every 4 levels instead of a mort
 
 ## Celestial Avatars
 
-* As a divine being, your original body becomes your first Avatar. Your existence is not dependent on this avatar's continued life.
-* Avatars all start with 20 POW, AGI, and MEN scores, but their SPI score is linked to your character's SPI since they are not separate persons.
-* Avatars are permanent until either they drop to 0 POW, or you decide to erase an avatar.
+* As a celestial, your original body becomes your first Avatar. Your existence is no longer tied to your body.
+* All new Avatars start with a 20 score for all abilities (POW, AGI, MEN) except for SPI, which is shared between all avatars, since your SPI is your essence.
+* Avatars are permanent until they drop to 0 POW or you erase them.
 * If you lose all of your avatars, you are disembodied and must wait 1 week to form a new prime avatar.

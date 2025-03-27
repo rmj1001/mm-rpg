@@ -13,6 +13,8 @@ nav_order: 8
 
 ## Becoming a Celestial
 
+---
+
 * All abilities (POW, AGI, MEN) are increased to 20.
 * You gain a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score.
 

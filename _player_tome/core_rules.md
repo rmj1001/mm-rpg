@@ -62,9 +62,9 @@ If you fail to meet your daily needs, you take the **Deprived** condition.
 
 ### Deprivation
 
-* Fatigue cannot be removed if your character is deprived.
-* You cannot heal without magick or elixirs if they are deprived.
-* You are no longer deprived if you take one day of intentional rest.
+* Fatigue cannot be removed if your character is **Deprived**.
+* You cannot heal without magick or elixirs if they are **Deprived**.
+* You are no longer **Deprived** if you take one day of intentional rest.
 
 ### Healing
 
@@ -112,11 +112,11 @@ Choose one of the following actions on your turn in a round of combat.
 * Remaining damage subtracts points from your POW score.
 * If your character loses POW points, roll POW save.
   * Success: Do nothing.
-  * Failure: Drop unconscious, take the **Deprived** condition.
+  * Failure: Drop **Unconscious**, take the **Deprived** condition.
 
 ### Unconsciousness & Death
 
-If an unconscious character is not aided by another or healed within an hour, that character dies.
+If an **Unconscious** character is not aided by another or healed within an hour, that character dies.
 
 ## Advancement
 

@@ -27,12 +27,12 @@ nav_order: 8
 * Your SPI represents your celestial essence.
 * Your inventory space is now functionally unlimited.
   * You can summon or store items in a special pocket dimension.
-* You no longer need food, water, or rests to heal. Deprivation no longer affects you.
+* You no longer need food, water, or rests to heal. You no longer take the **Deprived** or **Unconscious** conditions.
 * You no longer roll a POW save when you take damage.
 * Fatigue Changes
   * Fatigue is tied to your celestial essence, not your avatar(s). It is no longer bound to your inventory.
-  * When you take a Fatigue, temporarily reduce your SPI score by that Fatigue, unless doing so would reduce your SPI to 0. 
-  * ***Mortal skills no longer give you fatigue.***
+  * When you take a Fatigue, temporarily reduce your SPI score by that Fatigue, unless doing so would reduce your SPI to 0.
+  * ***Mortal skills no longer give you Fatigue.***
 
 ## Advancement
 
@@ -53,7 +53,7 @@ Celestials may choose ONE of the following options every 4 levels instead of a m
 | Celestial Nullification             | 2 Fatigue           | You destroy target mortal being. Nullified beings cease to exist entirely.            |
 | Celestial Healing                  | 1 Fatigue           | Target's POW is fully restored.                                                       |
 | Celestial Avatar                   | 2 Fatigue           | You create an extra avatar you control.                                               |
-| Celestial Magick                    | -                   | All spells may be cast by you once per day without taking a fatigue.                  |
+| Celestial Magick                    | -                   | All spells may be cast by you once per day without taking a Fatigue.                  |
 | Celestial Burn                      | Destroy all avatars | Kill up to `#(SPI)` target mortal beings in an instant.                            |
 | **Perfected Celestial Power** | -                   | Permanently remove any limitations, consequences, or requirements from another power. |
 

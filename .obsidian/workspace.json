@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "41ebc3298866c13f",
+        "id": "f1a9ac9d209f0bac",
         "type": "tabs",
         "children": [
           {
-            "id": "e027dc4ad60b644e",
+            "id": "ecca2de60cf0198d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_warden_tome/4-bestiary.md",
-                "mode": "preview",
-                "source": true
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "4-bestiary"
+              "title": "New tab"
             }
           }
         ]
@@ -94,7 +90,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_warden_tome/4-bestiary.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +99,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 4-bestiary"
+              "title": "Backlinks"
             }
           },
           {
@@ -113,12 +108,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_warden_tome/4-bestiary.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from 4-bestiary"
+              "title": "Outgoing links"
             }
           },
           {
@@ -142,13 +136,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_warden_tome/4-bestiary.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of 4-bestiary"
+              "title": "Outline"
             }
           },
           {
@@ -179,19 +172,24 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e027dc4ad60b644e",
+  "active": "ecca2de60cf0198d",
   "lastOpenFiles": [
-    "_warden_tome/3-create_creatures.md",
+    "README.md",
+    "LICENSE.md",
+    "index.md",
+    "_player_tome/1-core_rules.md",
+    "_player_tome/5-magick.md",
+    "{{site.baseurl}}/market.md",
+    "_player_tome/2-character-creation.md",
+    "{{site.baseurl}}",
     "_warden_tome/4-bestiary.md",
+    "_warden_tome/3-create_creatures.md",
     "_warden_tome/2-adventure_design.md",
     "_warden_tome/1-running_the_game.md",
     "_player_tome/8-celestia.md",
     "_player_tome/7-realms.md",
     "_player_tome/6-alchemy.md",
-    "_player_tome/5-magick.md",
     "_player_tome/4-skills.md",
-    "_player_tome/3-market.md",
-    "_player_tome/2-character-creation.md",
-    "_player_tome/1-core_rules.md"
+    "_player_tome/3-market.md"
   ]
 }

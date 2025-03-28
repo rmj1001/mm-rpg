@@ -2,7 +2,7 @@
 title: Bestiary
 layout: default
 permalink: /bestiary
-nav_order: 3
+nav_order: 4
 ---
 
 # Bestiary

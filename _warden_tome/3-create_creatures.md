@@ -2,7 +2,7 @@
 title: Creature Creation
 layout: default
 permalink: /create_creatures
-nav_order: 4
+nav_order: 3
 ---
 
 # How to Create Custom Creatures

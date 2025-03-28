@@ -21,11 +21,11 @@ Potions take effect when they are drunk or touch a target by some means (splashi
 
 ---
 
-| Potion      | Description                                           |
-| ----------- | ----------------------------------------------------- |
-| Healing     | Restore 1d6 POW.                                      |
-| Harming     | Deal 1d8 damage.                                      |
-| Poison      | Deal 1d4 damage/round for 1d4 rounds.                 |
+| Potion      | Description                                          |
+| ----------- | ---------------------------------------------------- |
+| Healing     | Restore 1d6 POW.                                     |
+| Harming     | Deal 1d8 damage.                                     |
+| Poison      | Deal 1d4 damage/round for 1d4 rounds.                |
 | Power\*     | Add 1d4 POW points, up to 20 total POW, for one day. |
 | Agility\*   | Add 1d4 AGI points, up to 20 total AGI, for one day. |
 | Mentality\* | Add 1d4 MEN points, up to 20 total MEN, for one day. |

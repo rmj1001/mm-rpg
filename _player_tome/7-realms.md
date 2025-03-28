@@ -6,7 +6,6 @@ permalink: /realms
 nav_order: 7
 
 ---
-
 # Realms
 
 * * *

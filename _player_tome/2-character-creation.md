@@ -59,7 +59,7 @@ Equipped armor grants the user armor points, which provide protection against so
 All items take up an inventory slot but the quantity of the item may vary inside the slot.
 
 - **Coin purse:** 0-100gp.
-- **Backpack:** 9 slots +1 for each point above 13 POW (max 15 slots).
+- **Backpack:** 10 slots +1 for each point above 15 POW (max 15 slots).
 - **Recommended adventuring gear:** rations, waterskin, torches.
 
 ***PRO TIP:*** Collaborate with the party to pick out equipment for the adventure so unnecessary duplicates aren’t an issue.

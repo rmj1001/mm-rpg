@@ -30,11 +30,25 @@ Grab a piece of paper and start generating your character!
 
 1. Choose a character name. [Fantasy Name Generators](https://www.fantasynamegenerators.com/) is a good place to find inspiration.
 2. Roll abilities.
-3. Add 4d20 gold pieces to your coin purse.
+3. Add 4d20 Coins to your coin purse OR take the optional Survival Kit below.
 4. Purchase [Armor]({{site.baseurl}}/market).
 5. Write down your Armor Points (**AP**). You get one AP per piece of armor.
 6. Buy [Weapons and Adventuring Gear]({{site.baseurl}}/market).
 7. Generate character details (see below).
+
+### Survival Kit
+
+**Coin Purse:** 1d4 Coins
+
+1. Breastplate (1 Armor)
+2. Sword (POW; 1d6)
+3. Bedroll
+4. Cloak and Hood
+5. Mess Kit
+6. Ration (7x)
+7. Sack (up to 200 Coins)
+8. Tinderbox
+9. Torch (3x)
 
 ## Abilities
 
@@ -58,11 +72,12 @@ Equipped armor grants the user armor points, which provide protection against so
 
 All items take up an inventory slot but the quantity of the item may vary inside the slot.
 
-- **Coin purse:** 0-100gp.
+- **Coin purse:** Holds 0-100 Coins.
 - **Backpack:** 10 slots +1 for each point above 15 POW (max 15 slots).
 - **Recommended adventuring gear:** rations, waterskin, torches.
 
 ***PRO TIP:*** Collaborate with the party to pick out equipment for the adventure so unnecessary duplicates aren’t an issue.
+
 
 ## Age
 

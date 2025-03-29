@@ -23,7 +23,7 @@ nav_order: 7
 * Hire retainers for executive tasks
 * Train some settlers for defense and warfare
 
-Note: All prices listed on this page are written in denominations of 1,000 GP. 50k is equivalent to 50,000 GP.
+Note: All prices listed on this page are written in denominations of 1,000 Coins. 50k is equivalent to 50,000 Coins.
 
 ## Building a Castle
 
@@ -33,42 +33,42 @@ Note: All prices listed on this page are written in denominations of 1,000 GP. 5
 
 The following are varieties of available fortifications. They may be extended with special features which enhance some character's abilities over time, or provide resources.
 
-| Fortification        | Cost      | Description                                                                                                                                           |
-| -------------------- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Wooden Fort          | 5,000 gp  | Forts are simple strongholds where characters can rest, heal, train, and work.                                                                        |
-| Fortified Settlement | 10,000 gp | Build stone walls and a gate around an existing settlement.                                                                                           |
-| Citadel & Castle     | 50,000 gp | Citadels provide a safer haven for characters, their servants, and the people they rule. They typically consist of several layers of walls and gates. |
+| Fortification        | Coins  | Description                                                                                                                                           |
+| -------------------- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Wooden Fort          | 5,000  | Forts are simple strongholds where characters can rest, heal, train, and work.                                                                        |
+| Fortified Settlement | 10,000 | Build stone walls and a gate around an existing settlement.                                                                                           |
+| Citadel & Castle     | 50,000 | Citadels provide a safer haven for characters, their servants, and the people they rule. They typically consist of several layers of walls and gates. |
 
 ### Defenses
 
 Each of these may be purchased once for a given Citadel & Castle.
 
-| Defense           | Cost | Description                                                 |
-| ----------------- | ---- | ----------------------------------------------------------- |
-| Moats             | 1k   | Attackers take 1d4 damage when entering the City.           |
-| Tunnels           | 1k   | City defenders go first in initiative.                      |
-| Archer Towers     | 5k   | City Archers in the fort may re-roll attacks once per turn. |
-| Pillboxes         | 3k   | City Archers promote their bows' damage dice.               |
-| Field Spikes      | 3k   | Attackers take 1d6 damage when entering the City.           |
-| Anti-magic fields | 20k  | Attackers cannot use spells within 1 mile of the City.      |
+| Defense           | Coins | Description                                                 |
+| ----------------- | ----- | ----------------------------------------------------------- |
+| Moats             | 1k    | Attackers take 1d4 damage when entering the City.           |
+| Tunnels           | 1k    | City defenders go first in initiative.                      |
+| Archer Towers     | 5k    | City Archers in the fort may re-roll attacks once per turn. |
+| Pillboxes         | 3k    | City Archers promote their bows' damage dice.               |
+| Field Spikes      | 3k    | Attackers take 1d6 damage when entering the City.           |
+| Anti-magic fields | 20k   | Attackers cannot use spells within 1 mile of the City.      |
 
 ### Skill Plots
 
-The following features may be added to a fortification for training and work. Unless otherwise noted, each feature costs 20k gold. All features may only be added once to a fortification.
+The following features may be added to a fortification for training and work. All features may only be added once to a fortification.
 
-| Skill Plot       | Description                                                                       |
-| ---------------- | --------------------------------------------------------------------------------- |
-| Martial Field    | Gain one extra combat skill every 4 levels.                                       |
-| Arcane Library   | Gain one extra arcane skill or spell every 4 levels.                              |
-| Chapel/Infirmary | Character may heal 1 more target per day.                                         |
-| Alchemy Lab      | Characters may add one additional elixir to their Book of Alchemy every 4 levels. |
-| Secret Passages  | Gain one extra utility skill every 4 levels.                                      |
+| Skill Plot       | Coins | Description                                                                       |
+| ---------------- | ----- | --------------------------------------------------------------------------------- |
+| Martial Field    | 20k   | Gain one extra combat skill every 4 levels.                                       |
+| Arcane Library   | 20k   | Gain one extra arcane skill or spell every 4 levels.                              |
+| Chapel/Infirmary | 20k   | Character may heal 1 more target per day.                                         |
+| Alchemy Lab      | 20k   | Characters may add one additional elixir to their Book of Alchemy every 4 levels. |
+| Secret Passages  | 20k   | Gain one extra utility skill every 4 levels.                                      |
 
 ## Retainers
 
 * * *
 
-Retainers are professional NPCs which serve your realm. They can be hired for a number of gold pieces per day and provide necessary administrative services. Talk to your Warden for hiring prices.
+Retainers are professional NPCs which serve your realm. They can be hired for a number of Coins per day and provide necessary administrative services. Talk to your Warden for hiring prices.
 
 ## Realm Administration
 

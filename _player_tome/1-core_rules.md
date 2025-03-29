@@ -72,7 +72,7 @@ If you fail to meet your daily needs, you take the **Deprived** condition.
   * This does not work if you are **Deprived**.
 * Potions: See the Alchemy page.
 * Healing Spells/Skills: See the Magick page.
-* Healing Services: These may be found in settlements but will cost gold.
+* Healing Services: These may be found in settlements but will cost Coins.
 
 ## Combat
 

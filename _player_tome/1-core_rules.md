@@ -72,6 +72,19 @@ If you fail to meet your daily needs, you take the **Deprived** condition.
 * Healing Spells: See the [Spells]({{site.baseurl}}/spells) page.
 * Healing Services: These may be found in settlements but will cost Coins.
 
+## Wilderness Exploration Activities
+
+---
+
+When you're traveling in the wilderness, sometimes you need to break up the monotony of travel. Below are some activities you can do while you're traveling to your destination.
+
+
+| Activity          | Description                                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Hunting & Fishing | Roll an AGI check. On success, gain 1d4 Rations.                                                                                         |
+| Play Game         | Once per day, play a game with a traveling companion. Remove 1 Fatigue.                                                                  |
+| Cartography       | Create a map of the area you're traveling. If you get lost in this area in the future, the map allows you to find your way successfully. |
+
 ## Combat
 
 ---

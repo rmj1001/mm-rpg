@@ -138,5 +138,5 @@ Starting at 20th level, characters may establish their own sovereign realms indi
 
 ### Celestial Play (Level 40+)
 
-* At 40th level, surviving characters become so powerful that they achieve godhood. See the [Celestia]({{site.baseurl}}/celestia) page for more details.
+* At 40th level, characters have the option to become Celestials. See the [Celestia]({{site.baseurl}}/celestia) page for more details.
 * You still gain levels as normal.

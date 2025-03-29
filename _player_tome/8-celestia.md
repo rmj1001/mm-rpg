@@ -15,8 +15,10 @@ nav_order: 8
 
 ---
 
+Candidates for Celestial ascension are given a harrowing quest by patron Celestials to complete. If you succeed, your Celestial patron grants you the spark of immortality.
+
 * All abilities (POW, AGI, MEN) are increased to 20.
-* You gain a new ability called "Spirit", or SPI. Roll 3d6 to determine your initial SPI score.
+* You gain a new ability called "Spirit", or SPI, which represents your Celestial essence. Roll 3d6 to determine your initial SPI score.
 
 **Note:** References to `#(SPI)` indicate using your current SPI score.
 
@@ -24,21 +26,22 @@ nav_order: 8
 
 ---
 
-* Your SPI represents your celestial essence.
-* Your inventory space is now functionally unlimited.
-  * You can summon or store items in a special pocket dimension.
-* You no longer need food, water, or rests to heal. You no longer take the **Deprived** or **Unconscious** conditions.
-* You no longer roll a POW save when you take damage.
-* Fatigue Changes
-  * Fatigue is tied to your celestial essence, not your avatar(s). It is no longer bound to your inventory.
-  * When you take a Fatigue, temporarily reduce your SPI score by that Fatigue, unless doing so would reduce your SPI to 0.
-  * ***Mortal skills no longer give you Fatigue.***
+* Inventory
+	* Your inventory space is now functionally unlimited. You can summon or store items in a special pocket dimension.
+* Health
+	* You can now heal as normal without any requirements like food or water. 
+	* You no longer take the **Deprived** or **Unconscious** conditions.
+	* You no longer roll a POW save when you take damage.
+* Fatigue
+	* Fatigue is tied to your celestial essence, not your avatar(s). It is no longer bound to your inventory.
+	* When you take a Fatigue, temporarily reduce your SPI score by that Fatigue, unless doing so would reduce your SPI to 0.
+	* ***Mortal skills no longer give you Fatigue.***
 
 ## Advancement
 
 ---
 
-Celestials may choose ONE of the following options every 4 levels instead of a mortal level up option:
+Every 4th level beyond 40, Celestials may choose ONE of the following options for advancement.
 
 * Increase SPI one point, up to a maximum of 20 total SPI.
 * Gain 1 celestial power.

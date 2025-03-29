@@ -5,7 +5,7 @@ permalink: /running-the-game
 nav_order: 1
 ---
 
-# How to Run Magick & Mazes
+# How to Referee Magick & Mazes
 
 * * *
 

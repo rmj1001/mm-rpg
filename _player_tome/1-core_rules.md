@@ -25,7 +25,7 @@ Roll 1d20; the result should be **UNDER** your relevant ability's number.
 | --------------- | ---------------------------- | ---------------------------- |
 | Power (POW)     | Strength/Constitution        | Damage, Sickness, Poison     |
 | Agility (AGI)   | Dexterity                    | Projectiles & Breath Weapons |
-| Mentality (MEN) | Intelligence/Wisdom/Charisma | Magick                       |
+| Mentality (MEN) | Intelligence/Wisdom/Charisma | Spells                       |
 
 ## Skills
 
@@ -36,10 +36,7 @@ Skills are special abilities that can be gained with advancement. Unless otherwi
 * Skill actions always succeed you're trained in them.
 * Unless otherwise indicated, skills give you 1 Fatigue when used.
 
-Skills References:
-
-* [Skills]({{site.baseurl}}/skills)
-* [Magick]({{site.baseurl}}/magick)
+Skills References: [Click Here]({{site.baseurl}}/skills)
 
 ## Character Health
 
@@ -62,8 +59,8 @@ If you fail to meet your daily needs, you take the **Deprived** condition.
 
 ### Deprivation
 
-* Fatigue cannot be removed if your character is **Deprived**.
-* You cannot heal without magick or elixirs if they are **Deprived**.
+* Fatigue cannot be removed if you are **Deprived**.
+* You cannot heal without arcana or elixirs if you are **Deprived**.
 * You are no longer **Deprived** if you take one day of intentional rest.
 
 ### Healing
@@ -71,7 +68,8 @@ If you fail to meet your daily needs, you take the **Deprived** condition.
 * Resting: Regain 1 POW point and remove 1 Fatigue per day if you meet your daily needs.
   * This does not work if you are **Deprived**.
 * Potions: See the Alchemy page.
-* Healing Spells/Skills: See the Magick page.
+* Healing Skills: See the [Skills]({{site.baseurl}}/skills) page.
+* Healing Spells: See the [Spells]({{site.baseurl}}/spells) page.
 * Healing Services: These may be found in settlements but will cost Coins.
 
 ## Combat
@@ -129,7 +127,7 @@ If an **Unconscious** character is not aided by another or healed within an hour
 * Power-ups: Every 4th level (level 4, 8, 12, etc), characters may choose one of the following boosts:
   * Abilities: One ability (POW, AGI, MEN) may be increased by one point, not exceeding 20 points for that ability.
   * [Skills]({{site.baseurl}}/skills): The character may acquire 1 new skill.
-  * [Arcana]({{site.baseurl}}/magick): One new spell may be added to your character's Spellbook if your character is trained in Arcana.
+  * [Arcana]({{site.baseurl}}/spells): One new spell may be added to your character's Spellbook if your character is trained in Arcana.
   * [Alchemy]({{site.baseurl}}/alchemy): One new elixir may be added to your character's Book of Alchemy if your character is trained in Alchemy.
 
 ### Realms (Level 20+)

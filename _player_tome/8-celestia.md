@@ -51,13 +51,13 @@ Every 4th level beyond 40, Celestials may choose ONE of the following options fo
 
 ---
 
-| Power                               | Consequence         | Description                                                                           |
-| ----------------------------------- | ------------------- | ------------------------------------------------------------------------------------- |
-| Celestial Nullification             | 2 Fatigue           | You destroy target mortal being. Nullified beings cease to exist entirely.            |
-| Celestial Healing                  | 1 Fatigue           | Target's POW is fully restored.                                                       |
-| Celestial Avatar                   | 2 Fatigue           | You create an extra avatar you control.                                               |
-| Celestial Magick                    | -                   | All spells may be cast by you once per day without taking a Fatigue.                  |
-| Celestial Burn                      | Destroy all avatars | Kill up to `#(SPI)` target mortal beings in an instant.                            |
+| Power                         | Consequence         | Description                                                                           |
+| ----------------------------- | ------------------- | ------------------------------------------------------------------------------------- |
+| Celestial Nullification       | 2 Fatigue           | You destroy target mortal being. Nullified beings cease to exist entirely.            |
+| Celestial Healing             | 1 Fatigue           | Target's POW is fully restored.                                                       |
+| Celestial Avatar              | 2 Fatigue           | You create an extra avatar you control.                                               |
+| Celestial Arcana              | -                   | All spells may be cast by you once per day without taking a Fatigue.                  |
+| Celestial Burn                | Destroy all avatars | Kill up to `#(SPI)` target mortal beings in an instant.                               |
 | **Perfected Celestial Power** | -                   | Permanently remove any limitations, consequences, or requirements from another power. |
 
 ### Powers Notes

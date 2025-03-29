@@ -35,18 +35,19 @@ Each character starts with one skill. Additional skills may be added later.
 | Disable Trap | The character successfully disables found easy traps.                                                                   | -            |
 | Navigation   | The character successfully re-orients the party if lost.                                                                | Compass      |
 | Espionage    | The character hides and listens to nearby conversation. The character is undetectable until they re-emerge from hiding. | -            |
+|              |                                                                                                                         |              |
 
 ## Arcana
 
 ---
 
-| Skill          | Fatigue   | Description                                                                                  | Requirements                                            |
-| -------------- | --------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| Sorcery        | 1 Fatigue | The character speaks an incantation from their spellbook.                                    | Spellbook or Spell Scroll (1 use/scroll)                |
-| Celestia       | 2 Fatigue | The character can pray for a number of spells equal to their empty inventory slots each day. | Holy Symbol & Patron Deity                              |
-| Blessing       | 1 Fatigue | Target is healed 1d6 POW.                                                                    | Holy Symbol & Patron Deity                              |
-| Curse          | 1 Fatigue | Target takes 1d6 damage.                                                                     | Holy Symbol & Patron Deity                              |
-| Sanctify Water | -         | Produce 3 bottles of Holy Water.                                                             | 3 Bottles of Water & Patron Deity                       |
-| Alchemy        | -         | Produces 3 bottles of an elixir found in the character's Book of Alchemy.                    | Book of Alchemy, Elixir Ingredients, 3 Bottles of Water |
+| Skill          | Fatigue   | Description                                                                                                                                                   | Requirements                                            |
+| -------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Sorcery        | 1 Fatigue | Cast a magical incantation from your spellbook.                                                                                                               | Spellbook or Spell Scroll (1 use/scroll)                |
+| Celestia       | 1 Fatigue | Pray for a number of spells equal to your empty inventory slots each day, these take up inventory space. Once cast, the spell disappears and becomes Fatigue. | Holy Symbol & Patron Deity                              |
+| Blessing       | 1 Fatigue | Target is healed 1d6 POW.                                                                                                                                     | Holy Symbol & Patron Deity                              |
+| Curse          | 1 Fatigue | Target takes 1d6 damage.                                                                                                                                      | Holy Symbol & Patron Deity                              |
+| Sanctify Water | -         | Produce 3 bottles of Holy Water.                                                                                                                              | 3 Bottles of Water & Patron Deity                       |
+| Alchemy        | -         | Produce 3 bottles of an elixir found in your Book of Alchemy.                                                                                                 | Book of Alchemy, Elixir Ingredients, 3 Bottles of Water |
 
 **Note:** Arcane skills that create Fatigue after casting may instead be attempted with a MEN check. A critical failure results in the Fatigue still being taken.

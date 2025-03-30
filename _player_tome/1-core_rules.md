@@ -65,14 +65,16 @@ If you fail to meet your daily needs, you take the **Deprived** condition.
 
 ### Healing
 
-* Resting: Regain 1 POW point and remove 1 Fatigue per day if you meet your daily needs.
-  * This does not work if you are **Deprived**.
+* Resting: Requires meeting daily needs.
+	* Regain 1 POW point, remove 1 Fatigue per day.
+	* Increase to 3 POW/Fatigue per day if you're on bed rest in a safe place.
+	* **Note:** This does not work if you are **Deprived**.
 * Potions: See the Alchemy page.
 * Healing Skills: See the [Skills]({{site.baseurl}}/skills) page.
 * Healing Spells: See the [Spells]({{site.baseurl}}/spells) page.
 * Healing Services: These may be found in settlements but will cost Coins.
 
-## Wilderness Exploration Activities
+## Wilderness Exploration
 
 ---
 

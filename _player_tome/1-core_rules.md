@@ -17,9 +17,12 @@ nav_order: 1
 
 Roll 1d20; the result should be **UNDER** your relevant ability's number.
 
-* Critical Success (1): Automatic Success.
-* Critical Fumble (20): Automatic Failure.
-* Your Warden may optionally institute some kind of boon or mishap when critical numbers are rolled.
+* Critical Rolls
+	* Critical Success (1): Automatic Success.
+	* Critical Fumble (20): Automatic Failure.
+	* Your Warden may optionally institute some kind of boon or mishap when critical numbers are rolled.
+* Advantage #: Roll # dice, take the lower roll.
+* Disadvantage #: Roll # dice, take the higher roll.
 
 | Ability         | Equivalents                  | Saving Throws                |
 | --------------- | ---------------------------- | ---------------------------- |

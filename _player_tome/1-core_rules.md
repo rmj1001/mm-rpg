@@ -36,7 +36,7 @@ Roll 1d20; the result should be **UNDER** your relevant ability's number.
 
 Skills are special abilities that can be gained with advancement. Unless otherwise noted:
 
-* Skill actions always succeed you're trained in them.
+* Skill actions always succeed if you are trained in them.
 * Unless otherwise indicated, skills give you 1 Fatigue when used.
 
 Skills References: [Click Here]({{site.baseurl}}/skills)
@@ -96,9 +96,9 @@ When you're traveling in the wilderness, sometimes you need to break up the mono
 
 ### Initiative
 
-* Group initiative: 1d6 (players vs enemies)
+* Group initiative: 1d6 per group (players vs enemies)
 * Group with higher roll attacks first
-* Initiative tie: Warden re-rolls.
+* Initative Tie: Re-roll for both groups.
 * Re-roll initiative after each round of combat.
 * Large Parties: Take turns going clockwise resolving combat during Party’s turn in combat.
 
@@ -119,8 +119,7 @@ Choose one of the following actions on your turn in a round of combat.
 ### Attack (Melee/Ranged)
 
 * Roll weapon hit dice.
-* Reduce damage by enemy combatant's AP.
-* Reduce target’s POW by net damage.
+* Reduce target’s POW by the result of the dice minus the enemy's AP.
 
 ### Taking Damage
 

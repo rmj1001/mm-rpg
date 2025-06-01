@@ -38,5 +38,5 @@ Potions take effect when they are drunk or touch a target by some means (splashi
 
 All elixirs on this page require the following ingredients. Other ingredients are determined at the Warden's discretion.
 
-* 3 Glass Bottles
+- Glass Bottle
 * Water

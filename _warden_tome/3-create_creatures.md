@@ -50,7 +50,7 @@ Armor:
 
 - Abilities: Keep most average.
 - One ability may be higher tiered, up to rare, if the NPC is exceptionally skilled in that ability.
-- Armor: Intelligent but Weak.
+- Armor: Intelligent but Weak (1-2 AP).
 - Weapon: One handed melee or weapon with consumable.
 - Special Ability: Don’t give the NPC a special ability unless they’re a friendly intelligent non-playable creature.
 
